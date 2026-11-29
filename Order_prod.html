@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Baker's Best - Order & Product Placement</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+	
+	header img {
+	    float: left;
+	}
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #EBD174;
+            color: #783A4D;
+        }
+
+        header {
+            background-color: #783A4D;
+            color: #EBD174;
+            padding: 20px;
+            text-align: right;
+        }
+
+        header h1 {
+            margin: 0 0 15px;
+        }
+	
+	header img {
+            float: left;
+            width: 220px;
+            height: 124px;
+            object-fit: contain;
+            }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+	    text-align: right;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav a {
+            color: #EBD174;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        #products {
+            background-color: #783A4D;
+            color: #EBD174;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .productBox {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .dropdown {
+            position: relative;
+            width: 340px;
+            padding: 20px;
+            background-color: #EBD174;
+            color: #783A4D;
+            border-radius: 10px;
+            cursor: pointer;
+            z-index: 1;
+            }
+
+	.dropdown:hover {
+            transform: translateY(-4px);
+            z-index: 100;
+            }
+
+        .dropdown img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto;
+            }
+
+        .dropeddown {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 240px;
+            background-color: #fff5d6;
+            color: #783A4D;
+            padding: 15px;
+            border: 2px solid #A58B08;
+            border-radius: 8px;
+            z-index: 10;
+            text-align: left;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        .dropdown:hover .dropeddown {
+            display: block;
+	    z-index: 10;
+        }
+
+        .dropeddown p {
+            line-height: 1.5;
+        }
+
+        #order {
+            padding: 30px 15px;
+        }
+
+        #order h1 {
+            text-align: center;
+        }
+
+        #orderForm {
+            background-color: #fff5d6;
+            width: 90%;
+            max-width: 650px;
+            margin: 25px auto;
+            padding: 30px;
+            border: 2px solid #783A4D;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        #orderForm label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 7px;
+            font-weight: bold;
+        }
+
+        #orderForm input,
+        #orderForm select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #783A4D;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            margin-top: 25px;
+            padding: 13px;
+            background-color: #783A4D;
+            color: #EBD174;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #542737;
+        }
+
+        #Result {
+            margin-top: 20px;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        footer {
+            background-color: #783A4D;
+            color: #EBD174;
+            padding: 15px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            #orderForm {
+                padding: 20px;
+            }
+
+            .dropdown {
+                width: 90%;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="bblogo.png" alt="Baker's Best"/>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#products">Menu</a></li>
+            <li><a href="#order">Order</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section id="products">
+
+    <h1>Our Products</h1>
+
+    <p>
+        We're delighted to bring you our collection of treats
+        and desserts, made with utmost love and care.
+    </p>
+
+    <div class="productBox">
+
+        <div class="dropdown">
+	    <img src="chococake.png" alt="Chocolate Cake">
+            <h3>Chocolate Cake</h3>
+            <strong>22 AED</strong>
+
+            <div class="dropeddown">
+                <h3>Chocolate Cake - 22 AED</h3>
+                <p>
+		Our chocolate cake made with a mix of dark chocolate and semi-sweet milk chocolate. Topped with rich and deep chcocolate 				gaunache. It is a chocolate lover's heaven and dream come true.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="dropdown">
+	    <img src="fruitcake.png" alt="Fruit Cake">
+            <h3>Fruit Cake</h3>
+            <strong>65 AED</strong>
+
+            <div class="dropeddown">
+                <h3>Fruit Cake - 65 AED</h3>
+                <p>
+                Light and airy vanilla cake, buttermilk icing, topped with the freshest and juiciest fruits. It was an after-meal desert, 				afternoon tea snack and a perfect gift for loved ones all at once.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="dropdown">
+	    <img src="scookie.png" alt="S'mores Cookie">
+            <h3>S'mores Cookie</h3>
+            <strong>11 AED</strong>
+
+            <div class="dropeddown">
+                <h3>S'mores Cookie - 11 AED</h3>
+                <p>
+                Our moist and buttery chocolate cookie topped with gooey and melty marshmallow and sea-salt. A balance so butter it might bring 			tears to your eyes.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="dropdown">
+	    <img src="bmuffin.png" alt="Blueberry Muffin">
+            <h3>Blueberry Muffin</h3>
+            <strong>13 AED</strong>
+
+            <div class="dropeddown">
+                <h3>Blueberry Muffin - 13 AED</h3>
+                <p>
+                    The most fluffiest and light muffin now with the most sweet and freshest blueberries in the mix.
+		    Hurry up, they run out soon ;)
+                </p>
+            </div>
+        </div>
+
+
+        <div class="dropdown">
+	    <img src="brownie.png" alt="Fudgie Brownie">
+            <h3>Fudgy Brownie</h3>
+            <strong>8.50 AED</strong>
+
+            <div class="dropeddown">
+                <h3>Fudgy Brownie - 8.50 AED</h3>
+                <p>
+                    Crispy along the edges and oozing with melty chocolate in the center. Get a piece of brownie, the best in town, not our words, 			the sales speak for themselves.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="order">
+
+    <h1>Order & Delivery</h1>
+
+    <form id="orderForm">
+
+        <label for="chococake">
+            How many chocolate cakes would you like? (Please keep it zero if you do not want any)
+        </label>
+        <input type="number" id="chococake"
+               min="0" step="1" value="0">
+
+
+        <label for="fruitcake">
+            How many fruit cakes would you like? (Please keep it zero if you do not want any)
+        </label>
+        <input type="number" id="fruitcake"
+               min="0" step="1" value="0">
+
+
+        <label for="smorecookie">
+            How many S'mores cookies would you like? (Please keep it zero if you do not want any)
+        </label>
+        <input type="number" id="smorecookie"
+               min="0" step="1" value="0">
+
+
+        <label for="bluemuffin">
+            How many blueberry muffins would you like? (Please keep it zero if you do not want any)
+        </label>
+        <input type="number" id="bluemuffin"
+               min="0" step="1" value="0">
+
+
+        <label for="brownie">
+            How many fudgy brownie pieces would you like? (Please keep it zero if you do not want any)
+        </label>
+        <input type="number" id="brownie"
+               min="0" step="1" value="0">
+
+
+        <label for="loc">Your delivery location:</label>
+
+        <select id="loc">
+            <option value="sharjah">Sharjah - 1 AED</option>
+            <option value="dubai">Dubai - 1.50 AED</option>
+            <option value="abu">Abu Dhabi - 2 AED</option>
+            <option value="ajman">Ajman - 2.50 AED</option>
+            <option value="ras">Ras Al Khaimah - 2 AED</option>
+            <option value="fuj">Fujairah - 3 AED</option>
+            <option value="uaq">Umm Al-Quwain - 3 AED</option>
+        </select>
+        
+        <label for="message">Any special request? </label>
+        <textarea name="message" id="message" maxlength="200"></textarea><br>
+
+        <button type="submit">Total Price (including delivery)</button>
+
+        <div id="Result" aria-live="polite"></div>
+
+    </form>
+
+</section>
+
+
+<footer>
+    <p>&copy; 2026 Baker's Best. All rights reserved.</p>
+</footer>
+
+
+<script src="bbscript.js"></script>
+
+</body>
+</html>
