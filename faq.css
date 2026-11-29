@@ -1,0 +1,87 @@
+
+
+body {
+    background-color: #EBD174;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #783A4D;
+}
+
+/* Header */
+header {
+    background-color: #783A4D;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation */
+nav {
+    background-color: #880813;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Section headings */
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    color: #783A4D;
+}
+
+/* FAQ and dietary cards */
+.faq-container,
+.dietary-container {
+    width: 80%;
+    margin: auto;
+}
+
+.question,
+.dietary {
+    background-color: white;
+    padding: 18px;
+    margin: 15px 0;
+    border: 2px solid #A58B08;
+    border-radius: 10px;
+}
+
+/* Card headings */
+.question h3,
+.dietary h3 {
+    color: #880813;
+}
+
+/* Card paragraphs */
+.question p,
+.dietary p {
+    color: #593B35;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #783A4D;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Mobile screen */
+@media screen and (max-width: 600px) {
+    .faq-container,
+    .dietary-container {
+        width: 90%;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+}
