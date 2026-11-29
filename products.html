@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Baker's Best</title>
+  <meta name="description" content="Cakes, cookies, breads, pastries and cupcakes baked fresh every day at Baker's Best in Sharjah.">
+  <link rel="icon" href="images/products/chocolate-chip-cookie.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header and main menu (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Baker's Best home page" width="640" height="385">
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-button">Menu</label>
+
+      <nav class="main-nav" aria-label="Main menu">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-menu">
+            <button type="button" class="nav-group current-group">Shop</button>
+            <ul class="sub-menu">
+              <li><a href="products.html" aria-current="page">Products</a></li>
+              <li><a href="order.html">Order and checkout</a></li>
+              <li><a href="preorder.html">Preorder and custom cakes</a></li>
+              <li><a href="calendar.html">Sales and seasonal calendar</a></li>
+            </ul>
+          </li>
+          <li class="has-menu">
+            <button type="button" class="nav-group">Community</button>
+            <ul class="sub-menu">
+              <li><a href="workshops.html">Workshops and classes</a></li>
+              <li><a href="rewards.html">Rewards and loyalty</a></li>
+              <li><a href="reviews.html">Reviews</a></li>
+            </ul>
+          </li>
+          <li class="has-menu">
+            <button type="button" class="nav-group">About</button>
+            <ul class="sub-menu">
+              <li><a href="our-team.html">Our team</a></li>
+              <li><a href="sponsors.html">Sponsors</a></li>
+              <li><a href="faq.html">Q&amp;A and dietary info</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Page title ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Our products</h1>
+        <p class="page-intro">Everything is baked in our Sharjah kitchen on the day you buy it. Order by 8 pm for delivery the next morning.</p>
+      </div>
+    </section>
+
+    <!-- ===== Product menu with category filter =====
+         The filter works with CSS only: each radio button below is linked
+         to a category, and products.css hides the other categories. -->
+    <section class="section container" aria-labelledby="menu-heading">
+      <h2 id="menu-heading">The menu</h2>
+
+      <input type="radio" name="category" id="cat-all" class="filter-input" checked>
+      <input type="radio" name="category" id="cat-cakes" class="filter-input">
+      <input type="radio" name="category" id="cat-cookies" class="filter-input">
+      <input type="radio" name="category" id="cat-breads" class="filter-input">
+      <input type="radio" name="category" id="cat-pastries" class="filter-input">
+      <input type="radio" name="category" id="cat-cupcakes" class="filter-input">
+
+      <div class="filter-bar">
+        <span class="filter-label">Show</span>
+        <label for="cat-all">Everything <span class="count">12</span></label>
+        <label for="cat-cakes">Cakes <span class="count">3</span></label>
+        <label for="cat-cookies">Cookies <span class="count">3</span></label>
+        <label for="cat-breads">Breads <span class="count">2</span></label>
+        <label for="cat-pastries">Pastries <span class="count">2</span></label>
+        <label for="cat-cupcakes">Cupcakes <span class="count">2</span></label>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Cakes -->
+        <article class="product cakes" id="strawberry-daisy-cake">
+          <div class="plate plate-rose">
+            <img src="images/products/strawberry-daisy-cake.svg" alt="Layered vanilla cake topped with strawberries and small white daisies" width="200" height="200">
+            <span class="badge">Bestseller</span>
+          </div>
+          <h3>Strawberry daisy cake</h3>
+          <p>Vanilla sponge with strawberry jam and whipped mascarpone, topped with fresh strawberries and edible daisies.</p>
+          <div class="product-foot">
+            <p class="price">AED 165 <span>whole cake, serves 10</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <article class="product cakes" id="fig-honey-cake">
+          <div class="plate plate-rose">
+            <img src="images/products/fig-honey-cake.svg" alt="Cake with honey dripping down the sides and fresh fig halves on top" width="200" height="200">
+            <a class="badge badge-season" href="calendar.html">Seasonal, Oct to Feb</a>
+          </div>
+          <h3>Fig and honey cake</h3>
+          <p>Brown butter sponge with honey cream and roasted figs, finished with a drizzle of sidr honey and pistachio crumb.</p>
+          <ul class="diet-tags">
+            <li class="tag-nuts">Contains nuts</li>
+          </ul>
+          <div class="product-foot">
+            <p class="price">AED 150 <span>whole cake, serves 8</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <article class="product cakes" id="flourless-chocolate-cake">
+          <div class="plate plate-rose">
+            <img src="images/products/flourless-chocolate-cake.svg" alt="Dark chocolate cake with dripping ganache and raspberries on top" width="200" height="200">
+          </div>
+          <h3>Flourless chocolate cake</h3>
+          <p>A dense dark chocolate cake made without any flour, covered in ganache and finished with raspberries.</p>
+          <ul class="diet-tags">
+            <li class="tag-gf">Gluten-free</li>
+          </ul>
+          <div class="product-foot">
+            <p class="price">AED 140 <span>whole cake, serves 8</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <!-- Cookies -->
+        <article class="product cookies" id="chocolate-chip-cookie">
+          <div class="plate plate-butter">
+            <img src="images/products/chocolate-chip-cookie.svg" alt="Golden round cookie with chocolate chips" width="200" height="200">
+          </div>
+          <h3>Chocolate chip cookie</h3>
+          <p>Brown sugar dough packed with dark and milk chocolate. Crisp at the edges and soft in the middle.</p>
+          <div class="product-foot">
+            <p class="price">AED 8 <span>each</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <article class="product cookies" id="pistachio-rose-cookie">
+          <div class="plate plate-butter">
+            <img src="images/products/pistachio-rose-cookie.svg" alt="Butter cookie sprinkled with green pistachio pieces and pink rose petals" width="200" height="200">
+            <span class="badge badge-new">New</span>
+          </div>
+          <h3>Pistachio rose cookie</h3>
+          <p>A short butter cookie with chopped pistachios and dried rose petals. Fragrant and not too sweet.</p>
+          <ul class="diet-tags">
+            <li class="tag-nuts">Contains nuts</li>
+          </ul>
+          <div class="product-foot">
+            <p class="price">AED 10 <span>each</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <article class="product cookies" id="date-maamoul">
+          <div class="plate plate-butter">
+            <img src="images/products/date-maamoul.svg" alt="Round patterned ma'amoul cookie dusted with sugar" width="200" height="200">
+          </div>
+          <h3>Date ma'amoul</h3>
+          <p>Semolina shortbread filled with spiced dates and pressed in a wooden mould. Made with olive oil instead of butter.</p>
+          <ul class="diet-tags">
+            <li class="tag-vegan">Vegan</li>
+          </ul>
+          <div class="product-foot">
+            <p class="price">AED 6 <span>each</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <!-- Breads -->
+        <article class="product breads" id="sourdough-loaf">
+          <div class="plate plate-sand">
+            <img src="images/products/sourdough-loaf.svg" alt="Round sourdough loaf with a curved score across the crust" width="200" height="200">
+          </div>
+          <h3>Sourdough loaf</h3>
+          <p>A country loaf fermented for 48 hours, with a crackly crust and an open crumb. Out of the oven at 6 every morning.</p>
+          <ul class="diet-tags">
+            <li class="tag-vegan">Vegan</li>
+          </ul>
+          <div class="product-foot">
+            <p class="price">AED 32 <span>800 g loaf</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <article class="product breads" id="zaatar-focaccia">
+          <div class="plate plate-sand">
+            <img src="images/products/zaatar-focaccia.svg" alt="Tray of dimpled focaccia with za'atar and cherry tomatoes" width="200" height="200">
+          </div>
+          <h3>Za'atar focaccia</h3>
+          <p>Olive oil focaccia topped with za'atar, cherry tomatoes and flaky sea salt. Great warm, better with labneh.</p>
+          <ul class="diet-tags">
+            <li class="tag-vegan">Vegan</li>
+          </ul>
+          <div class="product-foot">
+            <p class="price">AED 28 <span>per tray</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <!-- Pastries -->
+        <article class="product pastries" id="butter-croissant">
+          <div class="plate plate-peach">
+            <img src="images/products/butter-croissant.svg" alt="Golden flaky croissant" width="200" height="200">
+          </div>
+          <h3>Butter croissant</h3>
+          <p>Laminated over three days with French butter for 27 thin, flaky layers. They sell out early on Fridays.</p>
+          <div class="product-foot">
+            <p class="price">AED 12 <span>each</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <article class="product pastries" id="cinnamon-roll">
+          <div class="plate plate-peach">
+            <img src="images/products/cinnamon-roll.svg" alt="Cinnamon roll swirl with white icing on top" width="200" height="200">
+          </div>
+          <h3>Cinnamon roll</h3>
+          <p>Soft brioche rolled with cinnamon sugar and finished with cream cheese icing while it is still warm.</p>
+          <div class="product-foot">
+            <p class="price">AED 14 <span>each</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <!-- Cupcakes -->
+        <article class="product cupcakes" id="red-velvet-cupcake">
+          <div class="plate plate-lilac">
+            <img src="images/products/red-velvet-cupcake.svg" alt="Red velvet cupcake with a tall swirl of white frosting" width="200" height="200">
+          </div>
+          <h3>Red velvet cupcake</h3>
+          <p>Cocoa buttermilk sponge with cream cheese frosting and a sprinkle of red velvet crumbs.</p>
+          <div class="product-foot">
+            <p class="price">AED 15 <span>each</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+        <article class="product cupcakes" id="lemon-blueberry-cupcake">
+          <div class="plate plate-lilac">
+            <img src="images/products/lemon-blueberry-cupcake.svg" alt="Cupcake with lilac frosting, blueberries and a lemon slice" width="200" height="200">
+          </div>
+          <h3>Lemon blueberry cupcake</h3>
+          <p>Lemon sponge with blueberry buttercream and a candied lemon slice. Made without eggs.</p>
+          <ul class="diet-tags">
+            <li class="tag-eggless">Eggless</li>
+          </ul>
+          <div class="product-foot">
+            <p class="price">AED 15 <span>each</span></p>
+            <a class="btn" href="order.html">Order</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== Cookie boxes (table) ===== -->
+    <section class="section container boxes" aria-labelledby="boxes-heading">
+      <div class="boxes-text">
+        <h2 id="boxes-heading">Cookie boxes</h2>
+        <p class="section-lead">Mix any of our cookies in one box. Every box is tied with our plum ribbon and includes a handwritten card if you ask for one at checkout.</p>
+        <a class="btn btn-outline" href="order.html">Build a box</a>
+      </div>
+
+      <table class="box-table">
+        <caption>Cookie box sizes and prices</caption>
+        <thead>
+          <tr>
+            <th scope="col">Box</th>
+            <th scope="col">Cookies</th>
+            <th scope="col">Price</th>
+            <th scope="col">You save</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Small</th>
+            <td>6</td>
+            <td>AED 42</td>
+            <td>AED 6</td>
+          </tr>
+          <tr>
+            <th scope="row">Medium</th>
+            <td>12</td>
+            <td>AED 80</td>
+            <td>AED 16</td>
+          </tr>
+          <tr>
+            <th scope="row">Party</th>
+            <td>24</td>
+            <td>AED 150</td>
+            <td>AED 42</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">Savings compared with buying the same number of chocolate chip cookies one by one.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- ===== Dietary tags explained ===== -->
+    <section class="section container diet-info" aria-labelledby="diet-heading">
+      <h2 id="diet-heading">What the tags mean</h2>
+      <dl class="tag-list">
+        <div>
+          <dt><span class="tag-vegan">Vegan</span></dt>
+          <dd>No eggs, dairy, honey or any other animal products.</dd>
+        </div>
+        <div>
+          <dt><span class="tag-gf">Gluten-free</span></dt>
+          <dd>Made without wheat, barley or rye flour.</dd>
+        </div>
+        <div>
+          <dt><span class="tag-eggless">Eggless</span></dt>
+          <dd>No eggs, but may contain dairy.</dd>
+        </div>
+        <div>
+          <dt><span class="tag-nuts">Contains nuts</span></dt>
+          <dd>Has nuts in the recipe itself, not just traces.</dd>
+        </div>
+      </dl>
+      <p class="diet-note">Everything is baked in one kitchen that also handles nuts, eggs, dairy, sesame and gluten, so we can't promise there are no traces. Full ingredient lists are on our <a href="faq.html">Q&amp;A and dietary info</a> page.</p>
+    </section>
+
+    <!-- ===== Custom cake call to action ===== -->
+    <section class="section container custom-cta">
+      <img src="images/products/strawberry-daisy-cake.svg" alt="" width="200" height="200">
+      <div>
+        <h2>Need a cake for a special day?</h2>
+        <p>Choose the size, flavour and message, and our cake designer will sketch it with you before we bake.</p>
+        <a class="btn" href="preorder.html">Design your cake</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Baker's Best</p>
+        <address>
+          Shop 4, Muwaileh Commercial<br>
+          Sharjah, United Arab Emirates<br>
+          <a href="tel:+97165550142">+971 6 555 0142</a>
+        </address>
+      </div>
+      <div>
+        <h2>Opening hours</h2>
+        <ul>
+          <li>Saturday to Thursday: 7 am to 9 pm</li>
+          <li>Friday: 2 pm to 10 pm</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Follow us</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-note">&copy; 2026 Baker's Best. A student project for 1501341 Web Programming, University of Sharjah.</p>
+    </div>
+  </footer>
+</body>
+</html>
