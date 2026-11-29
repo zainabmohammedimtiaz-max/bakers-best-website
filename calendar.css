@@ -1,0 +1,130 @@
+
+
+body {
+    background-color: #EBD174;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #783A4D;
+}
+
+/* Header */
+header {
+    background-color: #783A4D;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation */
+nav {
+    background-color: #880813;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Calendar heading */
+h2 {
+    text-align: center;
+    color: #783A4D;
+    margin-top: 30px;
+}
+
+/* Calendar layout */
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    width: 85%;
+    margin: auto;
+    gap: 5px;
+}
+
+/* Calendar dates */
+.calendar div {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    min-height: 35px;
+    border: 1px solid #A58B08;
+}
+
+/* Days of the week */
+.calendar .day-name {
+    background-color: #783A4D;
+    color: white;
+    font-weight: bold;
+}
+
+/* Empty calendar spaces */
+.calendar .empty {
+    background-color: transparent;
+    border: none;
+}
+
+/* Special sale dates */
+.calendar .special {
+    background-color: #880813;
+    color: white;
+    font-weight: bold;
+}
+
+/* Upcoming events */
+.events {
+    width: 80%;
+    margin: auto;
+}
+
+.event {
+    background-color: white;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 2px solid #A58B08;
+}
+
+.event h3 {
+    color: #880813;
+}
+
+.event p {
+    color: #593B35;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #783A4D;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Mobile screen */
+@media screen and (max-width: 600px) {
+    .calendar {
+        width: 96%;
+        gap: 2px;
+    }
+
+    .calendar div {
+        padding: 5px 2px;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .events {
+        width: 90%;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+}
