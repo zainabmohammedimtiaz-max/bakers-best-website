@@ -1,68 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FAQ - Sweet Crumbs Bakery</title>
-    <link rel="stylesheet" href="bakery7.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Answers to common bakery questions and dietary information at Bakers Best.">
+  <title>Q&amp;A &amp; Dietary Info | Bakers Best</title>
+  <link rel="stylesheet" href="bakers-best-core.css">
+  <link rel="stylesheet" href="bakery7.css">
+  <script src="bakers-best-site.js" defer></script>
 </head>
-<body>
-    <header>
-        <h1>Sweet Crumbs Bakery</h1>
-        <p>Freshly baked with love!</p>
-    </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="bakery7.html">FAQ</a>
-        <a href="contact.html">Contact Us</a>
+<body class="faq-page">
+  <div class="announcement">A little seasonality, a lot of craft. <span>Here to make every bake a little easier.</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Bakers Best home"><img src="images/logo.png" alt="Bakers Best logo"></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-home" href="index.html">Home</a>
+      <details class="nav-dropdown">
+        <summary>Shop <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="products.html">Products</a>
+          <a href="order.html">Order &amp; Checkout</a>
+          <a href="bakers-best-cake-studio.html">Pre-order &amp; Custom Cakes</a>
+          <a href="calendar.html">Sales &amp; Seasonal Calendar</a>
+        </div>
+      </details>
+      <details class="nav-dropdown">
+        <summary>Community <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Workshops &amp; Classes</a>
+          <a href="bakers-best-rewards-club.html">Rewards &amp; Loyalty</a>
+          <a href="reviews.html">Reviews</a>
+        </div>
+      </details>
+      <details class="nav-dropdown current-group">
+        <summary>About <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="our-team.html">Our Team</a>
+          <a href="bakers-best-sponsors.html">Sponsors</a>
+          <a href="bakery7.html">Q&amp;A &amp; Dietary Info</a>
+        </div>
+      </details>
+      <a class="nav-contact" href="contact.html">Contact Us</a>
     </nav>
+  </header>
 
-    <main>
-        <h2>Frequently Asked Questions</h2>
-        <div class="faq-container">
-            <div class="question">
-                <h3>1. Do you make custom cakes?</h3>
-                <p>Yes! We offer customized cakes for birthdays, weddings and special occasions.</p>
-            </div>
-            <div class="question">
-                <h3>2. How far in advance should I order?</h3>
-                <p>We recommend placing your order at least 3-5 days in advance.</p>
-            </div>
-            <div class="question">
-                <h3>3. Do you offer delivery?</h3>
-                <p>Yes! We offer delivery to selected locations.</p>
-            </div>
-            <div class="question">
-                <h3>4. How should I store my cakes?</h3>
-                <p>Cakes should be stored in the refrigerator to maintain freshness.</p>
-            </div>
-        </div>
+  <main class="faq-content">
+    <section class="faq-intro">
+      <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE HELP FROM OUR KITCHEN</p>
+      <h1>Good to <em>know.</em></h1>
+      <p>Answers to your bakery questions, plus a little guidance on ingredients and dietary needs.</p>
+    </section>
 
-        <h2>Dietary Information</h2>
-        <div class="dietary-container">
-            <div class="dietary">
-                <h3>Vegan Options</h3>
-                <p>We offer selected products made without animal-derived ingredients.</p>
-            </div>
-            <div class="dietary">
-                <h3>Gluten-Free Options</h3>
-                <p>Some of our baked goods are available with gluten-free ingredients.</p>
-            </div>
-            <div class="dietary">
-                <h3>Dairy Information</h3>
-                <p>Some products contain milk, butter and other dairy ingredients.</p>
-            </div>
-            <div class="dietary">
-                <h3>Allergen Information</h3>
-                <p>Our products may contain nuts, eggs, milk and other allergens. Please contact us before ordering.</p>
-            </div>
-        </div>
-    </main>
+    <section class="faq-section" aria-labelledby="faq-heading">
+      <div class="faq-section-heading">
+        <p class="section-kicker">01 / BEFORE YOU ORDER</p>
+        <h2 id="faq-heading">Frequently asked <em>questions.</em></h2>
+      </div>
+      <div class="faq-grid">
+        <article class="faq-card"><span class="faq-number">01</span><h3>Do you make custom cakes?</h3><p>Yes! We offer customised cakes for birthdays, weddings and special occasions.</p></article>
+        <article class="faq-card"><span class="faq-number">02</span><h3>How far in advance should I order?</h3><p>We recommend placing your order at least 3–5 days in advance.</p></article>
+        <article class="faq-card"><span class="faq-number">03</span><h3>Do you offer delivery?</h3><p>Yes! We offer delivery to selected locations. Please contact us to check availability.</p></article>
+        <article class="faq-card"><span class="faq-number">04</span><h3>How should I store my cakes?</h3><p>Cakes should be stored in the refrigerator to help maintain their freshness.</p></article>
+      </div>
+    </section>
 
-    <footer>
-        <p>© 2026 Sweet Crumbs Bakery | Made with love ♡</p>
-    </footer>
+    <section class="dietary-section" aria-labelledby="dietary-heading">
+      <div class="faq-section-heading">
+        <p class="section-kicker">02 / WHAT GOES INTO OUR BAKES</p>
+        <h2 id="dietary-heading">Dietary <em>information.</em></h2>
+        <p class="section-intro">We want you to feel confident about what you enjoy. If you have a question about a specific product, please contact us before ordering.</p>
+      </div>
+      <div class="dietary-grid">
+        <article class="dietary-card"><span class="dietary-mark">✳</span><h3>Vegan options</h3><p>We offer selected products made without animal-derived ingredients.</p></article>
+        <article class="dietary-card"><span class="dietary-mark">✳</span><h3>Gluten-free options</h3><p>Some of our baked goods are available with gluten-free ingredients.</p></article>
+        <article class="dietary-card"><span class="dietary-mark">✳</span><h3>Dairy information</h3><p>Some products contain milk, butter and other dairy ingredients.</p></article>
+        <article class="dietary-card"><span class="dietary-mark">✳</span><h3>Allergen information</h3><p>Our products may contain nuts, eggs, milk and other allergens. Please contact us before ordering.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><a href="index.html" class="footer-brand">Bakers<br><em>Best.</em></a><p>Thoughtful bakes for<br>the beautifully ordinary.</p><div class="footer-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="contact.html">Say hello ↗</a><a href="bakers-best-rewards-club.html">Rewards club ↗</a><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a></div></div>
+    <div class="footer-extra"><div class="footer-extra-group"><span class="footer-extra-label">Visit us</span><span>Shop 4, Muwaileh Commercial, Sharjah, United Arab Emirates</span><a href="tel:+97165550142">+971 6 555 0142</a></div><div class="footer-extra-group"><span class="footer-extra-label">Opening hours</span><span>Saturday to Thursday: 7 am to 9 pm</span><span>Friday: 2 pm to 10 pm</span></div></div>
+    <div class="footer-bottom"><span>© 2026 Bakers Best</span><span>MADE SLOWLY · ENJOYED FULLY</span><a href="index.html">Home ↑</a></div>
+  </footer>
 </body>
 </html>
