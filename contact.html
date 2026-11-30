@@ -1,4 +1,344 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Contact Bakers Best."><title>Contact | Bakers Best</title><link rel="stylesheet" href="bakers-best-core.css"><script src="bakers-best-site.js" defer></script><style>.contact-wrap{background:var(--cream);padding:80px 10%;display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:start}.contact-wrap h1{font-size:clamp(48px,6vw,76px);margin:20px 0}.contact-wrap p{color:#6f5d56;max-width:440px}.contact-details{margin-top:32px;font-size:13px;line-height:2}.contact-form{background:var(--paper);padding:32px;box-shadow:12px 12px 0 #d9c3a4;display:flex;flex-direction:column}.contact-form label{font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 6px}.contact-form input,.contact-form textarea{border:0;border-bottom:1px solid #bba99a;background:transparent;padding:12px 2px;font:inherit;outline:none}.contact-form textarea{min-height:110px;resize:vertical}.contact-form button{align-self:flex-start;margin-top:22px}.contact-note{font-size:11px;color:#806d61;margin-top:12px}@media(max-width:700px){.contact-wrap{grid-template-columns:1fr;padding:60px 7%;gap:35px}.contact-form{padding:24px 20px;box-shadow:7px 7px 0 #d9c3a4}}</style></head>
-<body><div class="announcement">A little seasonality, a lot of craft. <span>Fresh from our kitchen every day.</span></div><header class="site-header"><a class="brand" href="index.html" aria-label="Bakers Best home"><img src="images/logo.png" alt="Bakers Best logo"></a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="main-nav" id="mainNav"><a href="index.html">Home</a><a href="products.html">The collection</a><a href="our-team.html">Our story</a><a href="calendar.html">Workshops</a><a href="bakers-best-sponsors.html">Sponsors</a><a href="bakers-best-cake-studio.html">Build a cake</a><a class="active" href="contact.html">Contact</a><a class="nav-rewards" href="bakers-best-rewards-club.html">Rewards <span>✳</span></a></nav></header>
-<main><section class="contact-wrap"><div><p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p><h1>Let's make<br><em>something lovely.</em></h1><p>Questions about an order, a celebration cake or one of our workshops? Send us a message and our team will be happy to help.</p><div class="contact-details"><strong>Email</strong><br><a href="mailto:hello@bakersbest.example">hello@bakersbest.example</a><br><strong>Phone</strong><br><a href="tel:+97165550142">+971 6 555 0142</a></div></div><form class="contact-form" id="contactForm"><label for="contactName">Your name</label><input id="contactName" name="name" required><label for="contactEmail">Email address</label><input id="contactEmail" name="email" type="email" required><label for="contactMessage">How can we help?</label><textarea id="contactMessage" name="message" required></textarea><button class="button button-dark" type="submit">Prepare message ↗</button><p class="contact-note" id="contactStatus" aria-live="polite">This demo form prepares an email; it does not send data to a server.</p></form></section></main><footer class="site-footer"><div class="footer-top"><a href="index.html" class="footer-brand">Bakers<br><em>Best.</em></a><p>Thoughtful bakes for<br>the beautifully ordinary.</p><div class="footer-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="bakers-best-rewards-club.html">Rewards club ↗</a></div></div><div class="footer-bottom"><span>© 2026 Bakers Best</span><span>MADE SLOWLY · ENJOYED FULLY</span><a href="#top">Back to top ↑</a></div></footer><script>document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();const n=document.getElementById('contactName').value.trim();const email=document.getElementById('contactEmail').value.trim();const msg=document.getElementById('contactMessage').value.trim();if(!n||!email||!msg){document.getElementById('contactStatus').textContent='Please complete all fields.';return;}const subject=encodeURIComponent('Bakers Best enquiry from '+n);const body=encodeURIComponent('Name: '+n+'\nEmail: '+email+'\n\n'+msg);window.location.href='mailto:hello@bakersbest.example?subject='+subject+'&body='+body;});</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fbf8f0">
+  <meta name="description" content="Get in touch with Baker's Best.">
+  <title>Contact Us | Baker's Best</title>
+  <link rel="stylesheet" href="bakers-best-core.css">
+  <link rel="stylesheet" href="product-order.css">
+  <script src="bakers-best-site.js" defer></script>
+  <script src="contact_us.js" defer></script>
+  <style>
+.contact-hero-layout {
+    grid-column: 1 / -1;  
+    width: min(1180px, 90%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    justify-content: space-between;
+    gap: 65px;
+    padding: 65px 0;
+}
+
+.contact-hero-layout .menu-hero-copy {
+    min-width: 0;
+    grid-column: 1;
+}
+
+.contact-details-card {
+    grid-column: 2;
+    justify-self: end;
+    align-self: center;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 440px;
+    padding: 38px;
+    background: #fbf8f0;
+    border: 1px solid #d9c9b9;
+    box-shadow: 0 12px 35px rgba(49, 29, 24, 0.10);
+}
+
+.contact-card-kicker {
+    margin: 0 0 10px;
+    color: #a65d45;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-details-card h2 {
+    margin: 0 0 28px;
+    color: #512d3a;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
+    float: none;
+}
+
+.contact-detail {
+    padding: 15px 0;
+    border-top: 1px solid #e5d9cb;
+}
+
+.contact-detail span {
+    display: block;
+    margin-bottom: 7px;
+    color: #a65d45;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.contact-detail p,
+.contact-detail a {
+    margin: 0;
+    color: #382923;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    text-decoration: none;
+}
+
+.contact-detail a:hover {
+    color: #a65d45;
+}
+
+@media (max-width: 760px) {
+    .contact-hero-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 45px 0;
+    }
+
+    .contact-details-card {
+        grid-column: 1;
+        justify-self: stretch;
+        max-width: 100%;
+        padding: 28px;
+    }
+
+    .contact-details-card h2 {
+        font-size: 27px;
+    }
+}
+
+#form {
+    max-width: 650px;
+    width: 100%;
+    margin: 30px auto;
+}
+
+#form label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #755d55;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#form input:not([type="submit"]),
+#form select,
+#form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9c9b9;
+    border-radius: 2px;
+    background: #fbf8f0;
+    color: #382923;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+}
+
+#form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+#form input:focus,
+#form select:focus,
+#form textarea:focus {
+    outline: 2px solid #a65d45;
+    outline-offset: 2px;
+}
+
+#form input[type="submit"] {
+    margin-top: 20px;
+    padding: 13px 30px;
+    border: none;
+    background: #512d3a;
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+}
+
+#form input[type="submit"]:hover {
+    background: #754454;
+}
+
+#charCount {
+    margin-top: 7px;
+    color: #755d55;
+    font-size: 12px;
+}
+
+#result {
+    margin-top: 15px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+}
+
+.menu-hero .contact-hero-layout .contact-details-card {
+    grid-column: 2;
+    justify-self: end;
+    margin-left: 0;
+    margin-right: 0;
+}
+  </style>
+</head>
+<body id="top">
+  <div class="announcement">A little seasonality, a lot of craft. <span>Fresh from our kitchen every day.</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Bakers Best home"><img src="images/logo.png" alt="Bakers Best logo"></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-home" href="index.html">Home</a>
+      <details class="nav-dropdown">
+        <summary>Shop <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="products.html">Products</a>
+          <a href="order.html">Order &amp; Checkout</a>
+          <a href="bakers-best-cake-studio.html">Pre-order &amp; Custom Cakes</a>
+          <a href="calendar.html">Sales &amp; Seasonal Calendar</a>
+        </div>
+      </details>
+      <details class="nav-dropdown">
+        <summary>Community <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Workshops &amp; Classes</a>
+          <a href="bakers-best-rewards-club.html">Rewards &amp; Loyalty</a>
+          <a href="reviews.html">Reviews</a>
+        </div>
+      </details>
+      <details class="nav-dropdown">
+        <summary>About <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="our-team.html">Our Team</a>
+          <a href="bakers-best-sponsors.html">Sponsors</a>
+          <a href="faq.html">Q&amp;A &amp; Dietary Info</a>
+        </div>
+      </details>
+      <a class="nav-contact active" href="contact.html" aria-current="page">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+<section class="menu-hero">
+    <div class="contact-hero-layout">
+
+        <div class="menu-hero-copy">
+            <p class="eyebrow">
+                <span class="eyebrow-line"></span>
+                Get in Touch With Us
+            </p>
+
+            <h1>
+                We are<br>
+                <em>waiting</em><br>
+                to hear<br>
+                from you!
+            </h1>
+        </div>
+
+        <aside class="contact-details-card">
+            <p class="contact-card-kicker">COME SAY HELLO</p>
+            <h2>Our Details</h2>
+
+            <div class="contact-detail">
+                <span>ADDRESS</span>
+                <p>
+                    P. O. Box 63827<br>
+                    Sharjah, United Arab Emirates
+                </p>
+            </div>
+
+            <div class="contact-detail">
+                <span>TELEPHONE</span>
+                <p>60050005</p>
+            </div>
+
+            <div class="contact-detail">
+                <span>FAX</span>
+                <p>+971 9 5000009</p>
+            </div>
+
+            <div class="contact-detail">
+                <span>EMAIL</span>
+                <p>
+                    <a href="mailto:info@bakersbest.ae">
+                        info@bakersbest.ae
+                    </a>
+                </p>
+            </div>
+        </aside>
+
+    </div>
+</section>
+
+  <section class="order-section section-pad" id="order">
+    <div class="order-intro">
+        <p class="section-kicker">ANOTHER WAY TO REACH US</p>
+        <h2>Let us <br><em>contact you</em></h2>
+        <p>Enter your details and the reason for contact as clearly as possible. We will reach you back in due time.</p>
+        <p class="order-note">Response from us are not immediate and may take some time. We appreciate your patience.</p>
+    </div>
+   
+  <form id="form" method="post" name="form">
+
+    <label for="name">Full name<span style="color:;">*</span></label>
+    <input type="text" name="name" id="name" autocomplete="name" required><br>
+
+    <label for="email">Email Address<span style="color:;">*</span></label>
+    <input type="email" name="email" id="email" autocomplete="email" required><br>
+
+    <label for="numb">Phone Number<span style="color:;">*</span></label>
+    <input type="tel" name="numb" id="numb" autocomplete="tel" required><br>
+
+    <label for="reason">Reason for Contact:</label>
+    <select name="reason" id="reason" required>
+        <option value="">Select a reason</option>
+        <option value="order">Service Issue</option>
+        <option value="spons">Sponsor or Collaboration Offer</option>
+        <option value="review">Review and Suggestion</option>
+        <option value="other">Other</option>
+    </select><br>
+
+  <label for="message">Describe your reason:</label>
+  <textarea name="message" id="message" maxlength="600" required></textarea>
+
+  <p id="charCount">0 / 600 characters</p>
+
+  <input type="submit" name="submit" id="submit" value="Submit">
+  <p id="result" aria-live="polite"></p>
+
+  </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a href="index.html" class="footer-brand">Bakers<br><em>Best.</em></a>
+      <p>Thoughtful bakes for<br>the beautifully ordinary.</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="contact.html">Say hello ↗</a>
+        <a href="bakers-best-rewards-club.html">Rewards club ↗</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok ↗</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+      </div>
+    </div>
+    <div class="footer-extra">
+      <div class="footer-extra-group">
+        <span class="footer-extra-label">Visit us</span>
+        <span>Shop 4, Muwaileh Commercial, Sharjah, United Arab Emirates</span>
+        <a href="tel:+97165550142">+971 6 555 0142</a>
+      </div>
+      <div class="footer-extra-group">
+        <span class="footer-extra-label">Opening hours</span>
+        <span>Saturday to Thursday: 7 am to 9 pm</span>
+        <span>Friday: 2 pm to 10 pm</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Bakers Best</span>
+      <span>MADE SLOWLY · ENJOYED FULLY</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
