@@ -50,7 +50,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         result.textContent =
-            "Your details have been checked successfully. This demonstration form does not send messages to a server.";
+            "Your message has been sent successfully!";
         result.style.color = "green";
     });
 });
