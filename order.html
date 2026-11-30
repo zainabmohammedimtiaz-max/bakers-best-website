@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fbf8f0">
+  <title>Order | Baker's Best</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="general.css">
+  <link rel="stylesheet" href="product-order.css">
+  <script src="bbscript.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Freshly baked, thoughtfully made <span>✦</span> Made with love in the UAE</div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Baker's Best home">
+      <img src="bblogo.png" alt="Baker's Best logo">
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a class="active" href="order.html">Order</a>
+      <a href="contact_us.html">Contact Us</a>
+      <a class="nav-rewards" href="rewards.html">Sweet rewards <span>✦</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-hero">
+      <div class="menu-hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE BAKER'S COLLECTION</p>
+        <h1>A little something<br><em>to sweeten</em> your day.</h1>
+        <p>Choose your favourite cakes, cookies and bakes below and we'll calculate your order, including delivery.</p>
+        <a class="button button-dark" href="#order">Build your order <span>↘</span></a>
+      </div>
+      <div class="menu-hero-art" aria-hidden="true">
+        <span class="hero-art-orbit"></span>
+        <span class="hero-art-fruit">✿</span>
+        <span class="hero-art-cake">Baked<br>with love</span>
+        <span class="hero-art-caption">A sweet moment, made for you.</span>
+      </div>
+    </section>
+
+    <section class="order-section section-pad" id="order">
+      <div class="order-intro">
+        <p class="section-kicker">YOUR TREATS, YOUR WAY</p>
+        <h2>Let's make it<br><em>an order.</em></h2>
+        <p>Set a quantity for each item with the + and − buttons (or type it in), then choose your delivery location. Your total updates as you go.</p>
+        <p><a class="text-link" href="products.html">Browse the full menu</a></p>
+        <p class="order-note">Prices and delivery fees are shown in AED.</p>
+      </div>
+
+      <form class="order-form" id="orderForm" novalidate>
+        <div class="form-heading">
+          <span>01 / YOUR SELECTION</span>
+          <span id="liveTotal">0 ITEMS · 0.00 AED</span>
+        </div>
+        <div class="order-groups">
+        <div class="order-group">
+          <h3 class="group-title">Cakes</h3>
+          <div class="order-row" id="strawberry-daisy-cake" data-name="Strawberry daisy cake" data-price="165">
+            <div class="order-item"><span class="item-name">Strawberry daisy cake</span><span class="item-price">165 AED <small>· whole cake, serves 10</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Strawberry daisy cake">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Strawberry daisy cake quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Strawberry daisy cake">+</button>
+            </div>
+          </div>
+          <div class="order-row" id="fig-honey-cake" data-name="Fig and honey cake" data-price="150">
+            <div class="order-item"><span class="item-name">Fig and honey cake</span><span class="item-price">150 AED <small>· whole cake, serves 8</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Fig and honey cake">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Fig and honey cake quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Fig and honey cake">+</button>
+            </div>
+          </div>
+          <div class="order-row" id="flourless-chocolate-cake" data-name="Flourless chocolate cake" data-price="140">
+            <div class="order-item"><span class="item-name">Flourless chocolate cake</span><span class="item-price">140 AED <small>· whole cake, serves 8</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Flourless chocolate cake">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Flourless chocolate cake quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Flourless chocolate cake">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="order-group">
+          <h3 class="group-title">Cookies</h3>
+          <div class="order-row" id="chocolate-chip-cookie" data-name="Chocolate chip cookie" data-price="8">
+            <div class="order-item"><span class="item-name">Chocolate chip cookie</span><span class="item-price">8 AED <small>· each</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Chocolate chip cookie">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Chocolate chip cookie quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Chocolate chip cookie">+</button>
+            </div>
+          </div>
+          <div class="order-row" id="pistachio-rose-cookie" data-name="Pistachio rose cookie" data-price="10">
+            <div class="order-item"><span class="item-name">Pistachio rose cookie</span><span class="item-price">10 AED <small>· each</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Pistachio rose cookie">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Pistachio rose cookie quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Pistachio rose cookie">+</button>
+            </div>
+          </div>
+          <div class="order-row" id="date-maamoul" data-name="Date ma&#39;amoul" data-price="6">
+            <div class="order-item"><span class="item-name">Date ma'amoul</span><span class="item-price">6 AED <small>· each</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Date ma&#39;amoul">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Date ma&#39;amoul quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Date ma&#39;amoul">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="order-group">
+          <h3 class="group-title">Breads</h3>
+          <div class="order-row" id="sourdough-loaf" data-name="Sourdough loaf" data-price="32">
+            <div class="order-item"><span class="item-name">Sourdough loaf</span><span class="item-price">32 AED <small>· 800 g loaf</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Sourdough loaf">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Sourdough loaf quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Sourdough loaf">+</button>
+            </div>
+          </div>
+          <div class="order-row" id="zaatar-focaccia" data-name="Za&#39;atar focaccia" data-price="28">
+            <div class="order-item"><span class="item-name">Za'atar focaccia</span><span class="item-price">28 AED <small>· per tray</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Za&#39;atar focaccia">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Za&#39;atar focaccia quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Za&#39;atar focaccia">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="order-group">
+          <h3 class="group-title">Pastries</h3>
+          <div class="order-row" id="butter-croissant" data-name="Butter croissant" data-price="12">
+            <div class="order-item"><span class="item-name">Butter croissant</span><span class="item-price">12 AED <small>· each</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Butter croissant">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Butter croissant quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Butter croissant">+</button>
+            </div>
+          </div>
+          <div class="order-row" id="cinnamon-roll" data-name="Cinnamon roll" data-price="14">
+            <div class="order-item"><span class="item-name">Cinnamon roll</span><span class="item-price">14 AED <small>· each</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Cinnamon roll">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Cinnamon roll quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Cinnamon roll">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="order-group">
+          <h3 class="group-title">Cupcakes</h3>
+          <div class="order-row" id="red-velvet-cupcake" data-name="Red velvet cupcake" data-price="15">
+            <div class="order-item"><span class="item-name">Red velvet cupcake</span><span class="item-price">15 AED <small>· each</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Red velvet cupcake">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Red velvet cupcake quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Red velvet cupcake">+</button>
+            </div>
+          </div>
+          <div class="order-row" id="lemon-blueberry-cupcake" data-name="Lemon blueberry cupcake" data-price="15">
+            <div class="order-item"><span class="item-name">Lemon blueberry cupcake</span><span class="item-price">15 AED <small>· each</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Lemon blueberry cupcake">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Lemon blueberry cupcake quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Lemon blueberry cupcake">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="order-group">
+          <h3 class="group-title">Cookie boxes</h3>
+          <p class="group-note">Mix any of our cookies in a box. Tell us which ones in the special request below.</p>
+          <div class="order-row" id="small-cookie-box" data-name="Small cookie box" data-price="42">
+            <div class="order-item"><span class="item-name">Small cookie box</span><span class="item-price">42 AED <small>· 6 cookies</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Small cookie box">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Small cookie box quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Small cookie box">+</button>
+            </div>
+          </div>
+          <div class="order-row" id="medium-cookie-box" data-name="Medium cookie box" data-price="80">
+            <div class="order-item"><span class="item-name">Medium cookie box</span><span class="item-price">80 AED <small>· 12 cookies</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Medium cookie box">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Medium cookie box quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Medium cookie box">+</button>
+            </div>
+          </div>
+          <div class="order-row" id="party-cookie-box" data-name="Party cookie box" data-price="150">
+            <div class="order-item"><span class="item-name">Party cookie box</span><span class="item-price">150 AED <small>· 24 cookies</small></span></div>
+            <div class="stepper">
+              <button class="step" type="button" data-step="-1" aria-label="Remove one Party cookie box">&minus;</button>
+              <input class="qty" type="number" min="0" max="99" step="1" value="0" inputmode="numeric" aria-label="Party cookie box quantity">
+              <button class="step" type="button" data-step="1" aria-label="Add one Party cookie box">+</button>
+            </div>
+          </div>
+        </div>
+        </div>
+
+        <label class="field-label" for="loc">Delivery location</label>
+        <select id="loc" name="location" required>
+          <option value="sharjah">Sharjah — 1.00 AED</option>
+          <option value="dubai">Dubai — 1.50 AED</option>
+          <option value="abu">Abu Dhabi — 2.00 AED</option>
+          <option value="ajman">Ajman — 2.50 AED</option>
+          <option value="ras">Ras Al Khaimah — 2.00 AED</option>
+          <option value="fuj">Fujairah — 3.00 AED</option>
+          <option value="uaq">Umm Al-Quwain — 3.00 AED</option>
+        </select>
+
+        <label class="loc-label" for="loc_desc">Specific location (please be descriptive):</label>
+        <div class="location-description-row">
+          <input type="text" id="loc_desc" name="loc_desc" maxlength="100">
+        </div>
+
+        <label class="field-label" for="message">Special request <span>(optional)</span></label>
+        <textarea id="message" name="message" rows="3" maxlength="200" placeholder="Allergies, cookie flavours for your box, or a little detail you'd like us to know…"></textarea>
+        <button class="button button-dark calculate-button" type="submit">Confirm my order <span>↗</span></button>
+        <div class="order-result" id="Result" aria-live="polite" aria-atomic="true"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="footer-brand" href="index.html">Baker's<br><em>Best.</em></a>
+      <p>A little sweetness<br>goes a long way.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Our menu</a>
+        <a href="#order">Place an order</a>
+        <a href="contactus.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Baker's Best. All rights reserved.</span><span>MADE WITH CARE ✦</span></div>
+  </footer>
+</body>
+</html>
