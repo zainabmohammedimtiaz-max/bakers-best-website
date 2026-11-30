@@ -1,7 +1,3 @@
-
-// Baker's Best - Order Price Calculator
-
-// Product prices in AED
 const prices = {
     chococake: 22,
     fruitcake: 65,
@@ -11,7 +7,6 @@ const prices = {
 };
 
 
-// Delivery fees based on location
 const deliveryFees = {
     sharjah: 1,
     dubai: 1.50,
@@ -22,19 +17,12 @@ const deliveryFees = {
     uaq: 3
 };
 
-
-// Get the order form
 const orderForm = document.getElementById("orderForm");
 
-
-// Listen for form submission
 orderForm.addEventListener("submit", function(event) {
 
-    // Prevent page refresh
     event.preventDefault();
 
-
-    // Get product quantities
     const quantities = {
         chococake: Number(document.getElementById("chococake").value),
         fruitcake: Number(document.getElementById("fruitcake").value),
@@ -44,7 +32,6 @@ orderForm.addEventListener("submit", function(event) {
     };
 
 
-    // Validate quantities
     for (const product in quantities) {
 
         if (
@@ -60,7 +47,6 @@ orderForm.addEventListener("submit", function(event) {
     }
 
 
-    // Calculate individual product costs
     const chocolateTotal = quantities.chococake * prices.chococake;
 
     const fruitTotal = quantities.fruitcake * prices.fruitcake;
@@ -72,7 +58,6 @@ orderForm.addEventListener("submit", function(event) {
     const brownieTotal = quantities.brownie * prices.brownie;
 
 
-    // Calculate subtotal
     const subtotal =
         chocolateTotal +
         fruitTotal +
@@ -81,19 +66,15 @@ orderForm.addEventListener("submit", function(event) {
         brownieTotal;
 
 
-    // Get selected delivery location
     const location = document.getElementById("loc").value;
 
 
-    // Calculate delivery fee
     const shipping = deliveryFees[location];
 
 
-    // Calculate final total
     const grandTotal = subtotal + shipping;
 
 
-    // Check if at least one product was ordered
     if (subtotal === 0) {
 
         document.getElementById("Result").innerHTML =
@@ -103,7 +84,6 @@ orderForm.addEventListener("submit", function(event) {
     }
 
 
-    // Display order summary
     document.getElementById("Result").innerHTML = `
 
         <hr>
