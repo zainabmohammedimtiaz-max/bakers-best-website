@@ -1,27 +1,56 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Bakery Calendar - Sweet Crumbs</title>
-    <link rel="stylesheet" href="calendar.css">
-    <link rel="stylesheet" href="bakers-best-core.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore seasonal sales, bakery dates and special events at Bakers Best.">
+  <title>Sales &amp; Seasonal Calendar | Bakers Best</title>
+  <link rel="stylesheet" href="bakers-best-core.css">
+  <link rel="stylesheet" href="calendar.css">
+  <script src="bakers-best-site.js" defer></script>
 </head>
-
-<body>
-
-    <header>
-        <h1>Sweet Crumbs Bakery</h1>
-        <p>Discover our special dates and offers!</p>
-    </header>
-
-    <nav class="main-nav">
-    <a href="index.html">Home</a>
-    <a href="products.html">Products</a>
-    <a href="bakery7.html">FAQ</a>
-    <a href="contact.html">Contact Us</a>
+<body class="calendar-page">
+  <div class="announcement">A little seasonality, a lot of craft. <span>Dates worth looking forward to.</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Bakers Best home"><img src="images/logo.png" alt="Bakers Best logo"></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-home" href="index.html">Home</a>
+      <details class="nav-dropdown current-group">
+        <summary>Shop <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="products.html">Products</a>
+          <a href="order.html">Order &amp; Checkout</a>
+          <a href="bakers-best-cake-studio.html">Pre-order &amp; Custom Cakes</a>
+          <a href="calendar.html">Sales &amp; Seasonal Calendar</a>
+        </div>
+      </details>
+      <details class="nav-dropdown">
+        <summary>Community <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Workshops &amp; Classes</a>
+          <a href="bakers-best-rewards-club.html">Rewards &amp; Loyalty</a>
+          <a href="reviews.html">Reviews</a>
+        </div>
+      </details>
+      <details class="nav-dropdown">
+        <summary>About <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="our-team.html">Our Team</a>
+          <a href="bakers-best-sponsors.html">Sponsors</a>
+          <a href="bakery7.html">Q&amp;A &amp; Dietary Info</a>
+        </div>
+      </details>
+      <a class="nav-contact" href="contact.html">Contact Us</a>
     </nav>
-
-    <h2>November 2026</h2>
+  </header>
+    <main class="calendar-page-content">
+      <section class="calendar-intro">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE BAKERS BEST YEAR</p>
+        <h1>Dates to <em>savour.</em></h1>
+        <p>Seasonal specials, little celebrations and lovely things happening at the bakery.</p>
+      </section>
+      <h2>November 2026</h2>
 
     <div class="calendar">
 
@@ -73,7 +102,7 @@
 
     </div>
 
-    <h2>Upcoming Bakery Events</h2>
+      <h2>Upcoming Bakery Events</h2>
 
     <div class="events">
 
@@ -94,9 +123,24 @@
 
     </div>
 
-    <footer>
-        <p>© 2026 Sweet Crumbs Bakery | Made with love ♡</p>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top"><a href="index.html" class="footer-brand">Bakers<br><em>Best.</em></a><p>Thoughtful bakes for<br>the beautifully ordinary.</p><div class="footer-links"><a href="contact.html">Say hello ↗</a><a href="bakers-best-rewards-club.html">Rewards club ↗</a><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a></div></div>
+    <div class="footer-extra">
+      <div class="footer-extra-group">
+        <span class="footer-extra-label">Visit us</span>
+        <span>Shop 4, Muwaileh Commercial, Sharjah, United Arab Emirates</span>
+        <a href="tel:+97165550142">+971 6 555 0142</a>
+      </div>
+      <div class="footer-extra-group">
+        <span class="footer-extra-label">Opening hours</span>
+        <span>Saturday to Thursday: 7 am to 9 pm</span>
+        <span>Friday: 2 pm to 10 pm</span>
+      </div>
+    </div>
+      <div class="footer-bottom"><span>© 2026 Bakers Best</span><span>MADE SLOWLY · ENJOYED FULLY</span><a href="index.html">Home ↑</a></div>
     </footer>
+
 
 </body>
 </html>
