@@ -13,15 +13,34 @@
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Bakers Best home"><img src="images/logo.png" alt="Bakers Best logo"></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="main-nav" id="mainNav">
-      <a class="active" href="index.html">Home</a>
-      <a href="products.html">The collection</a>
-      <a href="our-team.html">Our story</a>
-      <a href="calendar.html">Workshops</a>
-      <a href="bakers-best-sponsors.html">Sponsors</a>
-      <a href="bakers-best-cake-studio.html">Build a cake</a>
-      <a href="contact.html">Contact</a>
-      <a class="nav-rewards" href="bakers-best-rewards-club.html">Rewards <span>✳</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-home active" href="index.html" aria-current="page">Home</a>
+      <details class="nav-dropdown">
+        <summary>Shop <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="products.html">Products</a>
+          <a href="order.html">Order &amp; Checkout</a>
+          <a href="bakers-best-cake-studio.html">Pre-order &amp; Custom Cakes</a>
+          <a href="calendar.html">Sales &amp; Seasonal Calendar</a>
+        </div>
+      </details>
+      <details class="nav-dropdown">
+        <summary>Community <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Workshops &amp; Classes</a>
+          <a href="bakers-best-rewards-club.html">Rewards &amp; Loyalty</a>
+          <a href="reviews.html">Reviews</a>
+        </div>
+      </details>
+      <details class="nav-dropdown">
+        <summary>About <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="our-team.html">Our Team</a>
+          <a href="bakers-best-sponsors.html">Sponsors</a>
+          <a href="faq.html">Q&amp;A &amp; Dietary Info</a>
+        </div>
+      </details>
+      <a class="nav-contact" href="contact.html">Contact Us</a>
     </nav>
   </header>
 
