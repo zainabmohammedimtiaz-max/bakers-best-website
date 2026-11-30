@@ -1,13 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
 
+* {
+    box-sizing: border-box;
+}
 
 body {
     background-color: #EBD174;
-    font-family: Arial, sans-serif;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
     margin: 0;
     color: #783A4D;
 }
 
-/* Header */
+/* Use the same heading font as the main Bakers Best website */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
 header {
     background-color: #783A4D;
     color: white;
@@ -15,30 +26,47 @@ header {
     padding: 25px;
 }
 
-/* Navigation */
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
 nav {
     background-color: #880813;
     text-align: center;
     padding: 15px;
+    font-family: 'DM Sans', sans-serif;
 }
 
 nav a {
     color: white;
     text-decoration: none;
     margin: 15px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
 }
 
-/* Section headings */
+nav a:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
 h2 {
     text-align: center;
     margin-top: 30px;
     color: #783A4D;
+    font-size: 32px;
 }
 
-/* FAQ and dietary cards */
 .faq-container,
 .dietary-container {
     width: 80%;
+    max-width: 1000px;
     margin: auto;
 }
 
@@ -51,29 +79,34 @@ h2 {
     border-radius: 10px;
 }
 
-/* Card headings */
 .question h3,
 .dietary h3 {
     color: #880813;
+    font-size: 20px;
+    margin-bottom: 8px;
 }
 
-/* Card paragraphs */
 .question p,
 .dietary p {
-    color: #593B35;
-    line-height: 1.6;
+    color: #783A4D;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
 }
 
-/* Footer */
 footer {
     background-color: #783A4D;
     color: white;
     text-align: center;
     padding: 15px;
     margin-top: 40px;
+    font-size: 13px;
 }
 
-/* Mobile screen */
+footer p {
+    margin-bottom: 0;
+}
+
 @media screen and (max-width: 600px) {
     .faq-container,
     .dietary-container {
@@ -83,5 +116,9 @@ footer {
     nav a {
         margin: 5px;
         display: inline-block;
+    }
+
+    h2 {
+        font-size: 27px;
     }
 }
