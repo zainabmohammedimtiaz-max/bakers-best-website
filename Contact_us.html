@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fbf8f0">
+  <title>Contact Us | Baker's Best</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="general.css">
+  <link rel="stylesheet" href="product-order.css">
+  <script src="contact_us.js" defer></script>
+
+<style>
+.contact-hero-layout {
+    grid-column: 1 / -1;  
+    width: min(1180px, 90%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    justify-content: space-between;
+    gap: 65px;
+    padding: 65px 0;
+}
+
+.contact-hero-layout .menu-hero-copy {
+    min-width: 0;
+    grid-column: 1;
+}
+
+.contact-details-card {
+    grid-column: 2;
+    justify-self: end;
+    align-self: center;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 440px;
+    padding: 38px;
+    background: #fbf8f0;
+    border: 1px solid #d9c9b9;
+    box-shadow: 0 12px 35px rgba(49, 29, 24, 0.10);
+}
+
+.contact-card-kicker {
+    margin: 0 0 10px;
+    color: #a65d45;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-details-card h2 {
+    margin: 0 0 28px;
+    color: #512d3a;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
+    float: none;
+}
+
+.contact-detail {
+    padding: 15px 0;
+    border-top: 1px solid #e5d9cb;
+}
+
+.contact-detail span {
+    display: block;
+    margin-bottom: 7px;
+    color: #a65d45;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.contact-detail p,
+.contact-detail a {
+    margin: 0;
+    color: #382923;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    text-decoration: none;
+}
+
+.contact-detail a:hover {
+    color: #a65d45;
+}
+
+@media (max-width: 760px) {
+    .contact-hero-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 45px 0;
+    }
+
+    .contact-details-card {
+        grid-column: 1;
+        justify-self: stretch;
+        max-width: 100%;
+        padding: 28px;
+    }
+
+    .contact-details-card h2 {
+        font-size: 27px;
+    }
+}
+
+#form {
+    max-width: 650px;
+    width: 100%;
+    margin: 30px auto;
+}
+
+#form label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #755d55;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#form input:not([type="submit"]),
+#form select,
+#form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9c9b9;
+    border-radius: 2px;
+    background: #fbf8f0;
+    color: #382923;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+}
+
+#form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+#form input:focus,
+#form select:focus,
+#form textarea:focus {
+    outline: 2px solid #a65d45;
+    outline-offset: 2px;
+}
+
+#form input[type="submit"] {
+    margin-top: 20px;
+    padding: 13px 30px;
+    border: none;
+    background: #512d3a;
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+}
+
+#form input[type="submit"]:hover {
+    background: #754454;
+}
+
+#charCount {
+    margin-top: 7px;
+    color: #755d55;
+    font-size: 12px;
+}
+
+#result {
+    margin-top: 15px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+}
+
+.menu-hero .contact-hero-layout .contact-details-card {
+    grid-column: 2;
+    justify-self: end;
+    margin-left: 0;
+    margin-right: 0;
+}
+</style>
+
+</head>
+<body>
+
+  <div class="announcement">Freshly baked, thoughtfully made <span>✦</span> Made with love in the UAE</div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Baker's Best home">
+      <img src="images/logo.png" alt="Baker's Best logo">
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="product-order.html">Menu & Order</a>
+      <a href="contactus.html">Contact Us</a>
+      <a class="nav-rewards" href="rewards.html">Sweet rewards <span>✦</span></a>
+    </nav>
+  </header>
+
+  <main>
+<section class="menu-hero">
+    <div class="contact-hero-layout">
+
+        <div class="menu-hero-copy">
+            <p class="eyebrow">
+                <span class="eyebrow-line"></span>
+                Get in Touch With Us
+            </p>
+
+            <h1>
+                We are<br>
+                <em>waiting</em><br>
+                to hear<br>
+                from you!
+            </h1>
+        </div>
+
+        <aside class="contact-details-card">
+            <p class="contact-card-kicker">COME SAY HELLO</p>
+            <h2>Our Details</h2>
+
+            <div class="contact-detail">
+                <span>ADDRESS</span>
+                <p>
+                    P. O. Box 63827<br>
+                    Sharjah, United Arab Emirates
+                </p>
+            </div>
+
+            <div class="contact-detail">
+                <span>TELEPHONE</span>
+                <p>60050005</p>
+            </div>
+
+            <div class="contact-detail">
+                <span>FAX</span>
+                <p>+971 9 5000009</p>
+            </div>
+
+            <div class="contact-detail">
+                <span>EMAIL</span>
+                <p>
+                    <a href="mailto:info@bakersbest.ae">
+                        info@bakersbest.ae
+                    </a>
+                </p>
+            </div>
+        </aside>
+
+    </div>
+</section>
+
+  <section class="order-section section-pad" id="order">
+    <div class="order-intro">
+        <p class="section-kicker">ANOTHER WAY TO REACH US</p>
+        <h2>Let us <br><em>contact you</em></h2>
+        <p>Enter your details and the reason for contact as clearly as possible. We will reach you back in due time.</p>
+        <p class="order-note">Response from us are not immediate and may take some time. We appreciate your patience.</p>
+    </div>
+   
+  <form id="form" method="post" name="form">
+
+    <label for="name">Full name<span style="color:;">*</span></label>
+    <input type="text" name="name" id="name" autocomplete="name" required><br>
+
+    <label for="email">Email Address<span style="color:;">*</span></label>
+    <input type="email" name="email" id="email" autocomplete="email" required><br>
+
+    <label for="numb">Phone Number<span style="color:;">*</span></label>
+    <input type="tel" name="numb" id="numb" autocomplete="tel" required><br>
+
+    <label for="reason">Reason for Contact:</label>
+    <select name="reason" id="reason" required>
+        <option value="">Select a reason</option>
+        <option value="order">Service Issue</option>
+        <option value="spons">Sponscor Or Collaboration Offer</option>
+        <option value="review">Review and Suggestion</option>
+        <option value="other">Other</option>
+    </select><br>
+
+  <label for="message">Describe your reason:</label>
+  <textarea name="message" id="message" maxlength="600" required></textarea>
+
+  <p id="charCount">0 / 600 characters</p>
+
+  <input type="submit" name="submit" id="submit" value="Submit">
+  <p id="result" aria-live="polite"></p>
+
+  </form>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="footer-brand" href="index.html">Baker's<br><em>Best.</em></a>
+      <p>A little sweetness<br>goes a long way.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="#products">Our menu</a>
+        <a href="#order">Place an order</a>
+        <a href="contactus.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Baker's Best. All rights reserved.</span><span>MADE WITH CARE ✦</span></div>
+  </footer>
+
+</body>
+</html>	
