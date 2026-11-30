@@ -11,3 +11,97 @@
 .perks-section{background:var(--paper)}.perks-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:12%;row-gap:34px;margin-top:48px}.perk{display:flex;gap:22px;border-top:1px solid var(--line);padding-top:20px}.perk>span{font-size:28px;color:var(--rust);width:32px}.perk h3{font-size:20px}.join-section{background:#f1e4d4;display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:start}.join-copy h2{margin:20px 0}.join-copy>p{font-size:12px;color:#79665d;max-width:350px;line-height:1.9}.join-decoration{display:flex;align-items:center;gap:13px;color:var(--rust);font-size:25px;margin-top:55px}.join-decoration span{font-size:8px;line-height:1.5;letter-spacing:.15em;color:#806d61}.join-form{background:var(--paper);padding:32px 35px;box-shadow:12px 12px 0 #d9c3a4}.form-title{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px;font-size:8px;letter-spacing:.16em;color:var(--rust)}.join-form>label{margin-top:20px}.consent{display:flex;align-items:flex-start;gap:10px;font-size:10px!important;line-height:1.6;text-transform:none!important;letter-spacing:0!important;margin:23px 0 17px!important}.consent input{accent-color:var(--plum);margin-top:3px}.join-form button{align-self:flex-start;min-width:190px}.privacy-note{font-size:9px;color:#99877b;line-height:1.6;margin:10px 0 0}.faq-section{background:var(--paper)}.faq-section h2{margin:18px 0 30px}.faq-list{max-width:850px}.faq-item{border-top:1px solid var(--line)}.faq-item:last-child{border-bottom:1px solid var(--line)}.faq-question{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;background:none;border:0;padding:19px 0;font-family:'Playfair Display';font-size:18px;color:var(--ink);cursor:pointer}.faq-question span{font-family:'DM Sans';font-size:20px;color:var(--rust);transition:.2s}.faq-answer{display:none;max-width:700px;color:#79665d;font-size:12px;line-height:1.8;padding:0 40px 20px 0;margin:0}.faq-item.open .faq-answer{display:block}.faq-item.open .faq-question span{transform:rotate(45deg)}
 @media(max-width:850px){.site-header{padding:0 5%;height:78px}.brand{width:125px;height:68px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:78px;left:0;right:0;background:var(--paper);padding:20px 6%;flex-direction:column;align-items:flex-start;gap:10px;border-bottom:1px solid var(--line)}.main-nav.open{display:flex}.main-nav .nav-rewards{margin-top:6px}.hero{padding:60px 7%;grid-template-columns:1fr;gap:35px}.hero-copy{padding:0}.hero-art{min-height:420px;max-width:570px;width:100%;justify-self:center}.hero-note{margin-top:35px}.section-pad{padding:70px 7%}.rewards-hero{padding:65px 8%;min-height:490px}.rewards-seal{right:8%;opacity:.55;width:190px;height:190px}.seal-center{width:115px;height:115px}.seal-center strong{font-size:42px}.intro-grid,.newsletter-section,.calculator-section,.join-section{grid-template-columns:1fr;gap:35px}.product-visual{height:240px}.calculator-copy{max-width:600px}.calc-footnote{margin-top:20px}.footer-top{grid-template-columns:1fr 1fr;row-gap:25px}.footer-links{grid-column:2;grid-row:1/3}.section-heading{align-items:flex-start;flex-direction:column}.section-heading>p{max-width:500px}}
 @media(max-width:560px){.announcement{font-size:8px;letter-spacing:.07em}.announcement span{display:none}.hero{padding-top:48px}.hero-art{min-height:340px}.fruit{font-size:85px}.fruit-fig{font-size:80px}.fruit-orange{font-size:70px}.pastry-disc{width:115px;height:115px;font-size:12px}.art-caption{font-size:16px}.intro-grid{gap:25px}.product-grid,.steps-grid{grid-template-columns:1fr}.product-visual{height:280px}.product-grid{gap:28px}.quote-band{padding:65px 15px}.newsletter-section h2{font-size:46px}.rewards-hero{min-height:470px;padding:55px 7%}.rewards-seal{right:-45px;top:35px;opacity:.22}.rewards-hero-copy{max-width:100%}.rewards-hero h1{font-size:62px}.steps-grid{gap:13px}.step-card{min-height:0}.perks-grid{grid-template-columns:1fr;gap:24px}.calculator-card{padding:27px 23px;box-shadow:8px 8px 0 #d6bd8e}.points-result strong{font-size:27px}.join-form{padding:25px 20px;box-shadow:7px 7px 0 #d9c3a4}.footer-top{grid-template-columns:1fr 1fr}.footer-brand{font-size:36px}.footer-top>p{font-size:14px}.footer-links{font-size:9px}.footer-bottom{gap:10px;flex-wrap:wrap;font-size:7px}.hero-actions{gap:18px;flex-wrap:wrap}}
+
+
+/* Shared Bakers Best navigation: the same header is used across the core pages. */
+.site-header{height:92px;padding:0 clamp(22px,6.5%,100px);gap:28px;}
+.brand{flex:0 0 150px;}
+.main-nav{flex:1;min-width:0;display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,1.8vw,30px);font-size:11px;white-space:nowrap;}
+.main-nav>a,.nav-dropdown>summary{font:inherit;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);cursor:pointer;}
+.main-nav>a{display:inline-flex;align-items:center;white-space:nowrap;flex:0 0 auto;}
+.nav-dropdown{position:relative;display:flex;align-items:center;}
+.nav-dropdown>summary{list-style:none;padding:10px 0;position:relative;white-space:nowrap;}
+.nav-dropdown>summary::-webkit-details-marker{display:none;}
+.nav-dropdown>summary span{color:var(--rust);font-size:13px;margin-left:5px;display:inline-block;transition:transform .2s ease;}
+.nav-dropdown[open]>summary span{transform:rotate(180deg);}
+.nav-dropdown>summary:after{content:'';position:absolute;left:0;bottom:3px;width:0;height:1px;background:var(--rust);transition:width .25s ease;}
+.nav-dropdown:hover>summary:after,.nav-dropdown:focus-within>summary:after,.nav-dropdown.current-group>summary:after{width:100%;}
+.nav-dropdown.current-group>summary{color:var(--plum);}
+.dropdown-menu{position:absolute;top:calc(100% + 10px);left:-18px;min-width:230px;padding:10px 0;background:var(--paper);border:1px solid var(--line);box-shadow:0 14px 30px rgba(46,36,35,.13);display:none;flex-direction:column;z-index:20;}
+/* Keep dropdown links hidden until the menu is opened or hovered. */
+.nav-dropdown[open] > .dropdown-menu,.nav-dropdown:hover > .dropdown-menu,.nav-dropdown:focus-within > .dropdown-menu{display:flex;}
+.dropdown-menu:before{content:'';position:absolute;left:0;right:0;top:-12px;height:12px;}
+.dropdown-menu a{display:block;padding:10px 17px!important;font-size:10px;letter-spacing:.07em;text-transform:none;white-space:normal;line-height:1.4;}
+.dropdown-menu a:after{display:none;}
+.dropdown-menu a:hover,.dropdown-menu a:focus-visible{background:#f1e7d8;color:var(--wine);}
+.nav-contact{margin-left:2px;}
+.nav-home.active:after,.nav-contact.active:after{width:100%;}
+@media(max-width:1200px) and (min-width:851px){.site-header{padding-left:3.5%;padding-right:3.5%;gap:16px}.brand{flex-basis:125px;width:125px}.main-nav{gap:clamp(9px,1.2vw,14px);font-size:10px}}
+@media(max-width:850px){
+  .site-header{height:78px;padding:0 5%;}
+  .brand{width:125px;height:68px;flex-basis:125px;}
+  .main-nav{display:none;position:absolute;top:78px;left:0;right:0;background:var(--paper);padding:18px 6% 24px;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:4px;border-bottom:1px solid var(--line);white-space:normal;}
+  .main-nav.open{display:flex;}
+  .main-nav>a,.nav-dropdown>summary{padding:11px 0;font-size:11px;}
+  .nav-dropdown{display:block;width:100%;}
+  .nav-dropdown>summary{display:block;}
+  .dropdown-menu{position:static;min-width:0;box-shadow:none;border:0;border-left:1px solid var(--line);margin:0 0 8px 8px;padding:2px 0 2px 8px;}
+  .dropdown-menu:before{display:none;}
+  .dropdown-menu a{padding:9px 12px!important;}
+  .menu-toggle{display:block;}
+}
+@media(max-width:560px){.announcement{font-size:8px;letter-spacing:.07em}.announcement span{display:none}}
+
+
+/* Desktop dropdowns are hover-driven; the menu closes as soon as the pointer leaves. */
+@media (min-width:851px) {
+  .nav-dropdown > summary { cursor:pointer; }
+  .nav-dropdown:not(:hover):not(:focus-within):not([open]) > .dropdown-menu { display:none; }
+  .nav-dropdown:hover > .dropdown-menu,
+  .nav-dropdown:focus-within > .dropdown-menu,
+  .nav-dropdown[open] > .dropdown-menu { display:flex; }
+}
+
+/* Real seasonal bake photography, cropped consistently with the original card layout. */
+.product-visual { isolation:isolate; }
+.seasonal-product-image {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.product-tag { z-index:2; }
+
+/* Supplementary store details: added beneath the original footer layout without restyling it. */
+.footer-extra {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:28px 48px;
+  padding:0 0 28px;
+  margin-top:-18px;
+  color:#cdb9a9;
+  font-size:10px;
+  line-height:1.9;
+  letter-spacing:.035em;
+}
+.footer-extra-group { display:flex; flex-direction:column; gap:2px; }
+.footer-extra-label {
+  color:var(--yellow);
+  font-family:'Figtree',Arial,sans-serif;
+  font-size:9px;
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  margin-bottom:3px;
+}
+.footer-extra a {
+  color:#f6ead5;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.footer-extra a:hover { color:var(--yellow); }
+@media(max-width:650px) {
+  .footer-extra { grid-template-columns:1fr; gap:16px; margin-top:-18px; }
+}

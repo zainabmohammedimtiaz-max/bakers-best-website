@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews | Baker's Best</title>
+  <meta name="description" content="Read what customers say about Baker's Best cakes, breads and workshops, and leave your own review.">
+  <link rel="icon" href="images/products/chocolate-chip-cookie.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/reviews.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header and main menu (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Baker's Best home page" width="640" height="385">
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-button">Menu</label>
+
+      <nav class="main-nav" aria-label="Main menu">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-menu">
+            <button type="button" class="nav-group">Shop</button>
+            <ul class="sub-menu">
+              <li><a href="products.html">Products</a></li>
+              <li><a href="order.html">Order and checkout</a></li>
+              <li><a href="preorder.html">Preorder and custom cakes</a></li>
+              <li><a href="calendar.html">Sales and seasonal calendar</a></li>
+            </ul>
+          </li>
+          <li class="has-menu">
+            <button type="button" class="nav-group current-group">Community</button>
+            <ul class="sub-menu">
+              <li><a href="workshops.html">Workshops and classes</a></li>
+              <li><a href="rewards.html">Rewards and loyalty</a></li>
+              <li><a href="reviews.html" aria-current="page">Reviews</a></li>
+            </ul>
+          </li>
+          <li class="has-menu">
+            <button type="button" class="nav-group">About</button>
+            <ul class="sub-menu">
+              <li><a href="our-team.html">Our team</a></li>
+              <li><a href="sponsors.html">Sponsors</a></li>
+              <li><a href="faq.html">Q&amp;A and dietary info</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Page title ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Reviews</h1>
+        <p class="page-intro">What our customers say once the box is empty. Read what others loved, then tell us about yours.</p>
+        <a class="btn btn-light" href="#write-review">Write a review</a>
+      </div>
+    </section>
+
+    <!-- ===== Rating summary ===== -->
+    <section class="section container summary" aria-labelledby="summary-heading">
+      <h2 id="summary-heading" class="visually-hidden">Rating summary</h2>
+
+      <div class="score">
+        <p class="score-number">4.8</p>
+        <p class="stars stars-large" aria-label="Average rating 4.8 out of 5">
+          <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        </p>
+        <p class="score-label">Average of 214 reviews</p>
+      </div>
+
+      <!-- Each bar's width is the share of reviews with that many stars -->
+      <ul class="bars">
+        <li>
+          <span class="bar-label">5 stars</span>
+          <span class="bar"><span class="bar-fill" style="width: 85%;"></span></span>
+          <span class="bar-count">182</span>
+        </li>
+        <li>
+          <span class="bar-label">4 stars</span>
+          <span class="bar"><span class="bar-fill" style="width: 10%;"></span></span>
+          <span class="bar-count">22</span>
+        </li>
+        <li>
+          <span class="bar-label">3 stars</span>
+          <span class="bar"><span class="bar-fill" style="width: 3%;"></span></span>
+          <span class="bar-count">6</span>
+        </li>
+        <li>
+          <span class="bar-label">2 stars</span>
+          <span class="bar"><span class="bar-fill" style="width: 1.5%;"></span></span>
+          <span class="bar-count">3</span>
+        </li>
+        <li>
+          <span class="bar-label">1 star</span>
+          <span class="bar"><span class="bar-fill" style="width: 0.5%;"></span></span>
+          <span class="bar-count">1</span>
+        </li>
+      </ul>
+
+      <div class="top-rated">
+        <h3>Highest rated this month</h3>
+        <ol>
+          <li>
+            <img src="images/products/strawberry-daisy-cake.svg" alt="" width="56" height="56">
+            <a href="products.html#strawberry-daisy-cake">Strawberry daisy cake</a>
+            <span class="top-score">4.9</span>
+          </li>
+          <li>
+            <img src="images/products/butter-croissant.svg" alt="" width="56" height="56">
+            <a href="products.html#butter-croissant">Butter croissant</a>
+            <span class="top-score">4.9</span>
+          </li>
+          <li>
+            <img src="images/products/sourdough-loaf.svg" alt="" width="56" height="56">
+            <a href="products.html#sourdough-loaf">Sourdough loaf</a>
+            <span class="top-score">4.8</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Featured review ===== -->
+    <section class="section container" aria-labelledby="featured-heading">
+      <h2 id="featured-heading" class="visually-hidden">Featured review</h2>
+      <figure class="featured">
+        <img src="images/products/strawberry-daisy-cake.svg" alt="The strawberry daisy cake" width="200" height="200">
+        <blockquote>
+          <p>I ordered the strawberry daisy cake for my mother's 60th. Priya called me the day before to check the message on top. It looked exactly like the sketch, and there wasn't a crumb left by the end of the night.</p>
+        </blockquote>
+        <figcaption>
+          <strong>Noura A.</strong>, Al Majaz, on the <a href="products.html#strawberry-daisy-cake">Strawberry daisy cake</a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== Latest reviews ===== -->
+    <section class="section container" aria-labelledby="latest-heading">
+      <h2 id="latest-heading">Latest reviews</h2>
+
+      <div class="review-list">
+        <article class="review">
+          <header class="review-head">
+            <span class="avatar av-plum" aria-hidden="true">HK</span>
+            <div>
+              <h3>Hamad K.</h3>
+              <p class="review-meta"><time datetime="2026-11-20">20 November 2026</time></p>
+            </div>
+          </header>
+          <p class="stars" aria-label="Rated 5 out of 5"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <p class="reviewed">Reviewed: <a href="products.html#sourdough-loaf">Sourdough loaf</a></p>
+          <p>Best sourdough I've had in Sharjah. The crust actually crackles when you cut it, and it still made great toast on day three.</p>
+          <p class="verified">Verified order</p>
+        </article>
+
+        <article class="review">
+          <header class="review-head">
+            <span class="avatar av-tangerine" aria-hidden="true">FR</span>
+            <div>
+              <h3>Fatima R.</h3>
+              <p class="review-meta"><time datetime="2026-11-17">17 November 2026</time></p>
+            </div>
+          </header>
+          <p class="stars" aria-label="Rated 5 out of 5"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <p class="reviewed">Reviewed: <a href="products.html#pistachio-rose-cookie">Pistachio rose cookie</a></p>
+          <img class="review-photo" src="images/products/pistachio-rose-cookie.svg" alt="Customer photo of a pistachio rose cookie" width="200" height="200">
+          <p>Not too sweet, which is exactly what I wanted. The rose is gentle, not perfumey. I've ordered the box of 12 twice this month.</p>
+          <p class="verified">Verified order</p>
+        </article>
+
+        <article class="review">
+          <header class="review-head">
+            <span class="avatar av-lilac" aria-hidden="true">DM</span>
+            <div>
+              <h3>Daniel M.</h3>
+              <p class="review-meta"><time datetime="2026-11-12">12 November 2026</time></p>
+            </div>
+          </header>
+          <p class="stars" aria-label="Rated 4 out of 5"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;<span class="star-off">&#9733;</span></span></p>
+          <p class="reviewed">Reviewed: <a href="products.html#butter-croissant">Butter croissant</a></p>
+          <p>Very flaky and properly buttery. My only problem is they sell out early on Fridays, so get there before 3 pm.</p>
+          <p class="verified">Verified order</p>
+          <div class="reply">
+            <p class="reply-from">Reply from Grace at Baker's Best</p>
+            <p>Thanks Daniel! You can now <a href="preorder.html">preorder croissants</a> up to two days ahead, so a bag will be waiting for you.</p>
+          </div>
+        </article>
+
+        <article class="review">
+          <header class="review-head">
+            <span class="avatar av-butter" aria-hidden="true">AS</span>
+            <div>
+              <h3>Aisha S.</h3>
+              <p class="review-meta"><time datetime="2026-11-09">9 November 2026</time></p>
+            </div>
+          </header>
+          <p class="stars" aria-label="Rated 5 out of 5"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <p class="reviewed">Reviewed: <a href="products.html#flourless-chocolate-cake">Flourless chocolate cake</a></p>
+          <p>My son can't eat gluten, and this was the first birthday cake he could share with everyone else at the party. Thank you for labelling everything so clearly.</p>
+          <p class="verified">Verified order</p>
+        </article>
+
+        <article class="review">
+          <header class="review-head">
+            <span class="avatar av-cherry" aria-hidden="true">RP</span>
+            <div>
+              <h3>Rahul P.</h3>
+              <p class="review-meta"><time datetime="2026-11-02">2 November 2026</time></p>
+            </div>
+          </header>
+          <p class="stars" aria-label="Rated 3 out of 5"><span aria-hidden="true">&#9733;&#9733;&#9733;<span class="star-off">&#9733;&#9733;</span></span></p>
+          <p class="reviewed">Reviewed: <a href="products.html#zaatar-focaccia">Za'atar focaccia</a></p>
+          <p>The flavour was great, but mine arrived a bit squashed in the box. I'd order it again for pickup rather than delivery.</p>
+          <p class="verified">Verified order</p>
+          <div class="reply">
+            <p class="reply-from">Reply from Grace at Baker's Best</p>
+            <p>Sorry about that, Rahul. We've switched to a stronger tray box for focaccia deliveries, and we've sent a voucher to your email for your next order.</p>
+          </div>
+        </article>
+
+        <article class="review">
+          <header class="review-head">
+            <span class="avatar av-plum" aria-hidden="true">SL</span>
+            <div>
+              <h3>Sara L.</h3>
+              <p class="review-meta"><time datetime="2026-10-30">30 October 2026</time></p>
+            </div>
+          </header>
+          <p class="stars" aria-label="Rated 5 out of 5"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <p class="reviewed">Reviewed: <a href="workshops.html">Kids' cookie decorating class</a></p>
+          <p>I took my two kids to Yousef's Saturday class. He was so patient with them, and they came home with a box of cookies they had decorated themselves.</p>
+          <p class="verified">Verified booking</p>
+        </article>
+
+        <article class="review">
+          <header class="review-head">
+            <span class="avatar av-tangerine" aria-hidden="true">MA</span>
+            <div>
+              <h3>Mohammed A.</h3>
+              <p class="review-meta"><time datetime="2026-10-25">25 October 2026</time></p>
+            </div>
+          </header>
+          <p class="stars" aria-label="Rated 4 out of 5"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;<span class="star-off">&#9733;</span></span></p>
+          <p class="reviewed">Reviewed: <a href="products.html#fig-honey-cake">Fig and honey cake</a></p>
+          <img class="review-photo" src="images/products/fig-honey-cake.svg" alt="Customer photo of the fig and honey cake" width="200" height="200">
+          <p>A lovely seasonal cake and really moist. I would like a little more honey, but the figs on top were perfect.</p>
+          <p class="verified">Verified order</p>
+        </article>
+
+        <article class="review">
+          <header class="review-head">
+            <span class="avatar av-lilac" aria-hidden="true">LH</span>
+            <div>
+              <h3>Leila H.</h3>
+              <p class="review-meta"><time datetime="2026-10-21">21 October 2026</time></p>
+            </div>
+          </header>
+          <p class="stars" aria-label="Rated 5 out of 5"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <p class="reviewed">Reviewed: <a href="products.html#lemon-blueberry-cupcake">Lemon blueberry cupcake</a></p>
+          <p>I bought two dozen for an office party. Nobody guessed they were made without eggs, and three people asked where they came from.</p>
+          <p class="verified">Verified order</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Write a review =====
+         No JavaScript here: the browser checks the "required" and "minlength"
+         rules itself, and after sending, the page jumps to #review-thanks,
+         which reviews.css shows using the :target selector. -->
+    <section class="section container write" id="write-review" aria-labelledby="write-heading">
+      <div class="write-intro">
+        <h2 id="write-heading">Write a review</h2>
+        <p>Tell other customers what you tried. Our team reads every review before it goes up, usually within a day.</p>
+      </div>
+
+      <div class="write-box">
+        <div class="thanks" id="review-thanks" role="status">
+          <h3>Thanks for your review</h3>
+          <p>We'll post it here after a quick check, usually within a day.</p>
+          <a class="btn btn-outline" href="reviews.html#latest-heading">Back to reviews</a>
+        </div>
+
+        <form class="review-form" action="reviews.html#review-thanks" method="get">
+          <div class="field">
+            <label for="r-name">Your first name</label>
+            <input type="text" id="r-name" name="name" required maxlength="30" autocomplete="given-name">
+          </div>
+
+          <div class="field">
+            <label for="r-product">What did you try?</label>
+            <select id="r-product" name="product" required>
+              <option value="">Choose a product or class</option>
+              <optgroup label="Cakes">
+                <option>Strawberry daisy cake</option>
+                <option>Fig and honey cake</option>
+                <option>Flourless chocolate cake</option>
+                <option>Custom cake</option>
+              </optgroup>
+              <optgroup label="Cookies">
+                <option>Chocolate chip cookie</option>
+                <option>Pistachio rose cookie</option>
+                <option>Date ma'amoul</option>
+              </optgroup>
+              <optgroup label="Breads and pastries">
+                <option>Sourdough loaf</option>
+                <option>Za'atar focaccia</option>
+                <option>Butter croissant</option>
+                <option>Cinnamon roll</option>
+              </optgroup>
+              <optgroup label="Cupcakes">
+                <option>Red velvet cupcake</option>
+                <option>Lemon blueberry cupcake</option>
+              </optgroup>
+              <optgroup label="Workshops">
+                <option>A workshop or class</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <!-- Star rating: the radios are in reverse order (5 to 1) so that the
+               CSS "~" selector can colour every star to the left of the chosen one. -->
+          <fieldset class="field rating-field">
+            <legend>Your rating</legend>
+            <div class="star-input">
+              <input type="radio" id="star5" name="rating" value="5" required>
+              <label for="star5"><span class="visually-hidden">5 stars</span>&#9733;</label>
+              <input type="radio" id="star4" name="rating" value="4">
+              <label for="star4"><span class="visually-hidden">4 stars</span>&#9733;</label>
+              <input type="radio" id="star3" name="rating" value="3">
+              <label for="star3"><span class="visually-hidden">3 stars</span>&#9733;</label>
+              <input type="radio" id="star2" name="rating" value="2">
+              <label for="star2"><span class="visually-hidden">2 stars</span>&#9733;</label>
+              <input type="radio" id="star1" name="rating" value="1">
+              <label for="star1"><span class="visually-hidden">1 star</span>&#9733;</label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="r-text">Your review</label>
+            <textarea id="r-text" name="review" rows="5" required minlength="20" maxlength="600" aria-describedby="r-text-hint"></textarea>
+            <p class="hint" id="r-text-hint">Between 20 and 600 characters.</p>
+          </div>
+
+          <div class="check">
+            <input type="checkbox" id="r-consent" name="consent" required>
+            <label for="r-consent">Show my first name and review on this page</label>
+          </div>
+
+          <button class="btn" type="submit">Post review</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Baker's Best</p>
+        <address>
+          Shop 4, Muwaileh Commercial<br>
+          Sharjah, United Arab Emirates<br>
+          <a href="tel:+97165550142">+971 6 555 0142</a>
+        </address>
+      </div>
+      <div>
+        <h2>Opening hours</h2>
+        <ul>
+          <li>Saturday to Thursday: 7 am to 9 pm</li>
+          <li>Friday: 2 pm to 10 pm</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Follow us</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-note">&copy; 2026 Baker's Best. A student project for 1501341 Web Programming, University of Sharjah.</p>
+    </div>
+  </footer>
+</body>
+</html>

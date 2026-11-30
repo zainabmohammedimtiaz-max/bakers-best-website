@@ -81,3 +81,72 @@ for (var i = 0; i < faqQuestions.length; i++) {
     this.setAttribute("aria-expanded", expanded);
   });
 }
+
+
+// Desktop navigation dropdowns: open on hover/focus only, and never stack.
+(function () {
+  var dropdowns = Array.prototype.slice.call(document.querySelectorAll(".main-nav .nav-dropdown"));
+  if (!dropdowns.length) return;
+
+  function closeOthers(activeDropdown) {
+    dropdowns.forEach(function (dropdown) {
+      if (dropdown !== activeDropdown) dropdown.removeAttribute("open");
+    });
+  }
+
+  function closeAll() {
+    dropdowns.forEach(function (dropdown) {
+      dropdown.removeAttribute("open");
+    });
+  }
+
+  dropdowns.forEach(function (dropdown) {
+    var summary = dropdown.querySelector(":scope > summary");
+
+    dropdown.addEventListener("pointerenter", function () {
+      if (window.matchMedia("(min-width: 851px)").matches) {
+        closeOthers(dropdown);
+        dropdown.setAttribute("open", "");
+      }
+    });
+
+    dropdown.addEventListener("pointerleave", function () {
+      if (window.matchMedia("(min-width: 851px)").matches) {
+        dropdown.removeAttribute("open");
+      }
+    });
+
+    dropdown.addEventListener("focusin", function () {
+      if (window.matchMedia("(min-width: 851px)").matches) {
+        closeOthers(dropdown);
+        dropdown.setAttribute("open", "");
+      }
+    });
+
+    dropdown.addEventListener("focusout", function (event) {
+      if (window.matchMedia("(min-width: 851px)").matches &&
+          !dropdown.contains(event.relatedTarget)) {
+        dropdown.removeAttribute("open");
+      }
+    });
+
+    if (summary) {
+      summary.addEventListener("click", function (event) {
+        if (window.matchMedia("(min-width: 851px)").matches) {
+          event.preventDefault();
+          event.stopPropagation();
+          closeOthers(dropdown);
+          dropdown.setAttribute("open", "");
+        }
+      });
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") closeAll();
+  });
+
+  window.addEventListener("resize", function () {
+    if (!window.matchMedia("(min-width: 851px)").matches) closeAll();
+  });
+})();

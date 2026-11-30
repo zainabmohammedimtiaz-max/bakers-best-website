@@ -1,0 +1,23 @@
+BAKERS BEST — SAFE INTEGRATION PATCH
+
+This folder contains ONLY files to add or update in the existing GitHub repository.
+It does not contain teammates’ original pages to replace.
+
+UPDATED (replace the same-named files):
+- index.html
+- bakers-best-cake-studio.html
+- bakers-best-rewards-club.html
+- bakers-best-sponsors.html
+
+ADD (these do not exist in the original ZIP):
+- contact.html
+- order.html
+- team.html, workshops.html, rewards.html, sponsors.html, preorder.html, faq.html (compatibility links to the existing canonical pages)
+- faq.css
+- css/ (copies of the existing CSS files, so the teammates’ existing relative links work)
+- images/products/ and images/team/ (copies of existing SVG artwork into the paths their pages expect)
+
+DO NOT delete or rename any existing files. Keep all original pages and all branches.
+Upload the contents of this patch folder into the repository root while on a new branch created from latest main. If GitHub asks to replace one of the four updated HTML files, that is intentional. Do not replace any other existing file.
+
+Note: order.html is a branded order landing page that links to Products and Build a Cake. The original Order_prod.html is preserved untouched. The contact page uses a mailto demo, not a server-backed form.

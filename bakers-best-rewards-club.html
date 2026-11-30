@@ -13,10 +13,34 @@
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Bakers Best home"><img src="images/logo.png" alt="Bakers Best logo"></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="main-nav" id="mainNav">
-      <a href="index.html">Home</a><a href="products.html">The collection</a><a href="team.html">Our story</a><a href="workshops.html">Workshops</a>
-      <a href="bakers-best-sponsors.html">Sponsors</a>
-      <a href="bakers-best-cake-studio.html">Build a cake</a><a href="contact.html">Contact</a><a class="nav-rewards active" href="bakers-best-rewards-club.html">Rewards <span>✳</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-home" href="index.html">Home</a>
+      <details class="nav-dropdown">
+        <summary>Shop <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="products.html">Products</a>
+          <a href="order.html">Order &amp; Checkout</a>
+          <a href="bakers-best-cake-studio.html">Pre-order &amp; Custom Cakes</a>
+          <a href="calendar.html">Sales &amp; Seasonal Calendar</a>
+        </div>
+      </details>
+      <details class="nav-dropdown current-group">
+        <summary>Community <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="workshops.html">Workshops &amp; Classes</a>
+          <a href="bakers-best-rewards-club.html">Rewards &amp; Loyalty</a>
+          <a href="reviews.html">Reviews</a>
+        </div>
+      </details>
+      <details class="nav-dropdown">
+        <summary>About <span aria-hidden="true">⌄</span></summary>
+        <div class="dropdown-menu">
+          <a href="our-team.html">Our Team</a>
+          <a href="bakers-best-sponsors.html">Sponsors</a>
+          <a href="faq.html">Q&amp;A &amp; Dietary Info</a>
+        </div>
+      </details>
+      <a class="nav-contact" href="contact.html">Contact Us</a>
     </nav>
   </header>
 
@@ -89,7 +113,19 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-top"><a href="index.html" class="footer-brand">Bakers<br><em>Best.</em></a><p>Thoughtful bakes for<br>the beautifully ordinary.</p><div class="footer-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="contact.html">Say hello ↗</a><a href="index.html">Back to home ↗</a></div></div>
+    <div class="footer-top"><a href="index.html" class="footer-brand">Bakers<br><em>Best.</em></a><p>Thoughtful bakes for<br>the beautifully ordinary.</p><div class="footer-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="contact.html">Say hello ↗</a><a href="index.html">Back to home ↗</a><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a></div></div>
+    <div class="footer-extra">
+      <div class="footer-extra-group">
+        <span class="footer-extra-label">Visit us</span>
+        <span>Shop 4, Muwaileh Commercial, Sharjah, United Arab Emirates</span>
+        <a href="tel:+97165550142">+971 6 555 0142</a>
+      </div>
+      <div class="footer-extra-group">
+        <span class="footer-extra-label">Opening hours</span>
+        <span>Saturday to Thursday: 7 am to 9 pm</span>
+        <span>Friday: 2 pm to 10 pm</span>
+      </div>
+    </div>
     <div class="footer-bottom"><span>© 2026 Bakers Best</span><span>MADE SLOWLY · ENJOYED FULLY</span><a href="index.html">Home ↑</a></div>
   </footer>
 </body>

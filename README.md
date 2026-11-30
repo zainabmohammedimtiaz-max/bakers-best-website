@@ -1,70 +1,58 @@
-# bakers-best-website
-Bakers Best – Online Bakery Website Programming Project
-BAKERS BEST — GITHUB PROJECT SETUP
-==================================
+# Baker's Best: Our team, Products, Reviews
 
-PROJECT STRUCTURE
------------------
-index.html                         Home page and GitHub Pages entry point
-bakers-best-core.css               Shared site styling
-bakers-best-site.js                Shared site interactions
-bakers-best-sponsors.html          Sponsors page
-bakers-best-cake-studio.html       Build My Cake page
-bakers-best-cake-studio.css        Cake-builder-only styling
-bakers-best-cake-studio.js         Cake-builder-only interactions
-bakers-best-rewards-club.html      Rewards & Loyalty page
-images/                            Shared image assets
+Pages 3, 4 and 8 of the Baker's Best website (1501341 Web Programming). They use only HTML and CSS, with no JavaScript.
 
-IMPORTANT: index.html is intentionally retained. GitHub Pages looks for an
-index.html entry point in the published folder. It is the one generic filename
-that should be treated as reserved for the homepage. Do not let teammates add
-or overwrite another index.html in the repository root.
+## Files
 
-BRANCH PLAN
------------
-1. Create the GitHub repository with a README (or upload the MAIN folder first).
-2. Put the contents of MAIN/ in the repository root and commit to main.
-   This gives the repository a working home page.
-3. Create your personal branch from main, for example:
-      zizou/bakers-best-pages
-   Replace "zizou" with your GitHub username if different.
-4. Put the contents of YOUR-BRANCH/ into the repository root while on that
-   branch. Commit and push the branch.
-5. Open a pull request from your branch into main. Review the file list, then
-   merge it. GitHub Pages will then publish the combined website from main.
-6. Invite teammates as repository collaborators. Ask each teammate to create
-   a branch from the latest main and use unique page and asset names.
+```
+our-team.html        Page 3: our story, team members, a day in the kitchen
+products.html        Page 4: menu with category filter, cookie box table, dietary tags
+reviews.html         Page 8: rating summary, reviews, write-a-review form
+css/base.css         Shared header, menu, page title band, buttons, footer
+css/team.css         Styles for our-team.html only
+css/products.css     Styles for products.html only
+css/reviews.css      Styles for reviews.html only
+images/logo.png      Cropped logo (background matches the header colour #783A4D)
+images/products/     12 product illustrations (SVG)
+images/team/         6 team portraits and the shopfront (SVG)
+```
 
-GITHUB PAGES
-------------
-After the homepage is committed to main:
-- Open the repository on GitHub.
-- Go to Settings > Pages.
-- Under Build and deployment, choose Deploy from a branch.
-- Select main and /(root), then Save.
-- After GitHub finishes publishing, the Pages URL will appear in Settings >
-  Pages. The homepage is index.html.
+## For the rest of the group
 
-TEAM FILE-NAMING RULE
----------------------
-Do not create generic root files such as styles.css, script.js, about.html,
-or another index.html. Use a unique project/person prefix, for example:
-  bakers-best-<page-name>-<yourname>.html
-  bakers-best-<page-name>-<yourname>.css
-  bakers-best-<page-name>-<yourname>.js
-Only shared integration files should be edited by agreement. Avoid renaming
-or replacing shared assets without coordinating with the team.
+The menu links to these file names. Rename the links if your pages use different names:
 
-LINKS
------
-The navigation contains links to pages planned for the wider team project
-(products.html, team.html, workshops.html, contact.html). Those pages are not
-included in this starter package. The four included pages and their assets
-are linked locally and can be opened directly. Links to pages not yet created
-will work once your teammates add those pages using the agreed filenames.
+| Page | File |
+|---|---|
+| Home | index.html |
+| Contact us | contact.html |
+| Q&A and dietary info | faq.html |
+| Order and checkout | order.html |
+| Preorder and custom cakes | preorder.html |
+| Rewards and loyalty | rewards.html |
+| Workshops and classes | workshops.html |
+| Sales and seasonal calendar | calendar.html |
+| Sponsors | sponsors.html |
 
-TEST LOCALLY
-------------
-Extract the ZIP and open index.html in a browser. For best results, use a
-local development server (for example, VS Code Live Server) because it behaves
-more like GitHub Pages.
+To give your page the same header and footer, link `css/base.css` and copy the `<header>` and `<footer>` blocks from any of these pages. Then, in the menu, move `aria-current="page"` to your own link and the `current-group` class to its group button.
+
+Fonts (Pacifico and Figtree) load from Google Fonts, so they need an internet connection. Without one, the page falls back to standard fonts.
+
+## CSS features used (useful for the discussion)
+
+- Custom properties (variables) for the colour palette, in `base.css`
+- Flexbox for the header, filter bar and review headers; Grid for the products, team and footer
+- Multi-column layout (`columns`) for the review list, and `float` for the review photos
+- `position: sticky` for the header and the timeline heading; `absolute` for the drop-down menus and badges
+- Pseudo-classes: `:hover`, `:focus-visible`, `:focus-within`, `:checked`, `:not()`, `:nth-child()`, `:target`, `:user-invalid`
+- Pseudo-elements: `::before` and `::after` for the scalloped awning edge, the timeline dots, the quote mark, the tick and the star icons
+- Sibling selectors (`~`, `+`) for the CSS-only category filter, star rating and mobile menu
+- `@keyframes` animation on the page title, and transitions on buttons and menus
+- Media queries for tablet and phone, plus `prefers-reduced-motion`
+- A styled `<table>` with `thead`, `tbody`, `tfoot` and `caption`
+
+## How the interactive parts work without JavaScript
+
+- **Product filter:** hidden radio buttons sit before the grid. For example, `#cat-cakes:checked ~ .product-grid .product:not(.cakes)` hides everything that isn't a cake.
+- **Star rating:** the radios are written 5 to 1 and displayed with `flex-direction: row-reverse`, so `input:checked ~ label` colours the chosen star and every star to its left.
+- **Review form:** the browser enforces `required`, `minlength` and `maxlength` itself. Submitting goes to `reviews.html#review-thanks`, and `#review-thanks:target` shows the thank-you message.
+- **Phone menu:** a hidden checkbox, where `.menu-toggle:checked ~ .main-nav` shows the menu.
