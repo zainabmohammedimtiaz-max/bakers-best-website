@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="bakers-best-core.css">
   <script src="bakers-best-site.js" defer></script>
 </head>
-<body>
-  <div class="announcement">A little seasonality, a lot of craft. <span>Fresh from our kitchen every day.</span></div>
+<body class="home-page">
+  <div class="announcement" aria-label="A little seasonality, a lot of craft. Fresh from our kitchen every day."><div class="announcement-track"><span class="announcement-copy">A little seasonality, a lot of craft. <span>Fresh from our kitchen every day.</span></span><span class="announcement-copy" aria-hidden="true">A little seasonality, a lot of craft. <span>Fresh from our kitchen every day.</span></span></div></div>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Bakers Best home"><img src="images/logo.png" alt="Bakers Best logo"></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -55,12 +55,13 @@
           <a class="text-link" href="our-team.html">A little about us <span>→</span></a>
         </div>
         <div class="hero-note"><span class="note-star">✳</span><span>Small batches. Thoughtful ingredients.<br>Always made fresh.</span></div>
+        <p class="daily-bake-note" id="dailyBake" aria-live="polite">A little recommendation from the counter: today's favourite is waiting.</p>
       </div>
       <div class="hero-art" aria-label="Seasonal fruit and pastry still life">
         <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
         <div class="art-label label-top">THE SUNDAY TABLE <span>NO. 01</span></div>
-        <div class="fruit fruit-lemon">🍋</div><div class="fruit fruit-fig">🍐</div>
-        <div class="fruit fruit-orange">🍊</div><div class="flower">✳</div>
+        <div class="fruit fruit-lemon" aria-hidden="true">🍋</div><div class="fruit fruit-fig" aria-hidden="true">🍐</div>
+        <div class="fruit fruit-orange" aria-hidden="true">🍊</div><div class="flower" aria-hidden="true">✳</div>
         <div class="pastry-disc"><span>BAKED<br>WITH<br>CARE</span></div>
         <div class="art-caption">A season worth<br>savouring.</div>
         <div class="art-label label-bottom">EST. WITH LOVE <span>FRESH DAILY</span></div>
@@ -79,20 +80,31 @@
 
     <section class="season-section section-pad">
       <div class="section-heading"><div><div class="section-kicker">02 / FROM THE COUNTER</div><h2>In season, <em>right now.</em></h2></div><a class="underlined-link" href="products.html">View all bakes <span>↗</span></a></div>
-      <div class="product-grid" id="seasonProducts">
-        <article class="product-card">
-          <div class="product-visual visual-tart"><span class="product-tag">BEST LOVED</span><img class="seasonal-product-image" src="images/seasonal/blood-orange-tart.jpg" alt="Blood orange tart with glossy ruby citrus slices"></div>
-          <div class="product-meta"><div><h3>Blood orange tart</h3><p>Almond cream · citrus curd</p></div><span class="price">AED 32</span></div>
-        </article>
-        <article class="product-card">
-          <div class="product-visual visual-loaf"><span class="product-tag">SMALL BATCH</span><img class="seasonal-product-image" src="images/seasonal/fig-honey-loaf.jpg" alt="Fig and honey loaf with fresh figs and a delicate glaze"></div>
-          <div class="product-meta"><div><h3>Fig &amp; honey loaf</h3><p>Fresh figs · wildflower honey</p></div><span class="price">AED 28</span></div>
-        </article>
-        <article class="product-card">
-          <div class="product-visual visual-pastry"><span class="product-tag">FROM THE OVEN</span><img class="seasonal-product-image" src="images/seasonal/golden-butter-croissant.jpg" alt="Golden flaky butter croissant"></div>
-          <div class="product-meta"><div><h3>Golden butter croissant</h3><p>French butter · 36-hour dough</p></div><span class="price">AED 18</span></div>
-        </article>
+      <div class="season-viewport" aria-label="A continuously moving selection of seasonal bakes">
+        <div class="season-track" id="seasonProducts">
+          <article class="product-card">
+            <figure class="product-visual visual-tart"><span class="product-tag">BEST LOVED</span><img class="seasonal-product-image" src="images/seasonal/blood-orange-tart.jpg" alt="Blood orange tart with glossy ruby citrus slices"><figcaption class="visually-hidden">Blood orange tart</figcaption></figure>
+            <div class="product-meta"><div><h3>Blood orange tart</h3><p>Almond cream · citrus curd</p></div><span class="price">AED 32</span></div>
+          </article>
+          <article class="product-card">
+            <figure class="product-visual visual-loaf"><span class="product-tag">SMALL BATCH</span><img class="seasonal-product-image" src="images/seasonal/fig-honey-loaf.jpg" alt="Fig and honey loaf with fresh figs and a delicate glaze"><figcaption class="visually-hidden">Fig and honey loaf</figcaption></figure>
+            <div class="product-meta"><div><h3>Fig &amp; honey loaf</h3><p>Fresh figs · wildflower honey</p></div><span class="price">AED 28</span></div>
+          </article>
+          <article class="product-card">
+            <figure class="product-visual visual-pastry"><span class="product-tag">FROM THE OVEN</span><img class="seasonal-product-image" src="images/seasonal/golden-butter-croissant.jpg" alt="Golden flaky butter croissant"><figcaption class="visually-hidden">Golden butter croissant</figcaption></figure>
+            <div class="product-meta"><div><h3>Golden butter croissant</h3><p>French butter · 36-hour dough</p></div><span class="price">AED 18</span></div>
+          </article>
+          <article class="product-card">
+            <figure class="product-visual visual-tart"><span class="product-tag">CITRUS &amp; BERRY</span><img class="seasonal-product-image" src="images/products/lemon-blueberry-cupcake-photo.webp" alt="Lemon and blueberry cupcake"><figcaption class="visually-hidden">Lemon blueberry cupcake</figcaption></figure>
+            <div class="product-meta"><div><h3>Lemon &amp; blueberry cupcake</h3><p>Lemon sponge · blueberry buttercream</p></div><span class="price">AED 16</span></div>
+          </article>
+          <article class="product-card">
+            <figure class="product-visual visual-loaf"><span class="product-tag">A LITTLE FLORAL</span><img class="seasonal-product-image" src="images/products/pistachio-rose-cookie-photo.webp" alt="Pistachio and rose cookie"><figcaption class="visually-hidden">Pistachio rose cookie</figcaption></figure>
+            <div class="product-meta"><div><h3>Pistachio &amp; rose cookie</h3><p>Toasted pistachio · rose petals</p></div><span class="price">AED 14</span></div>
+          </article>
+        </div>
       </div>
+      <p class="season-motion-note">A few favourites from our counter, on a gentle little loop.</p>
     </section>
 
     <section class="quote-band"><span class="quote-mark">“</span><blockquote>There is beauty in the everyday.<br><em>We make a little more of it.</em></blockquote><p>THE BAKERS BEST PROMISE</p></section>

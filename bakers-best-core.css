@@ -105,3 +105,55 @@
 @media(max-width:650px) {
   .footer-extra { grid-template-columns:1fr; gap:16px; margin-top:-18px; }
 }
+
+
+/* TRIAL ENHANCEMENTS — gentle motion, with reduced-motion support. */
+.announcement{overflow:hidden;display:flex;align-items:center;justify-content:flex-start;padding:0;white-space:nowrap}
+.announcement-track{display:flex;align-items:center;width:max-content;min-width:max-content;animation:announcement-drift 34s linear infinite}
+.announcement-copy{display:inline-flex;align-items:center;gap:12px;padding:0 42px;font-size:10px;letter-spacing:.13em;text-transform:uppercase}
+.announcement-copy>span{color:#f5bd72}
+@keyframes announcement-drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.daily-bake-note{margin:18px 0 0;color:#8b5b49;font:italic 14px 'Playfair Display',serif;letter-spacing:.01em}
+.fruit{animation:fruit-float 7s ease-in-out infinite;will-change:transform}
+.fruit-lemon{animation-delay:-1.2s}.fruit-fig{animation-delay:-3.6s}.fruit-orange{animation-delay:-5.1s}
+@keyframes fruit-float{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -13px;rotate:3deg}}
+.season-viewport{position:relative;overflow:hidden;padding:4px 0 12px;mask-image:linear-gradient(to right,transparent 0%,#000 9%,#000 91%,transparent 100%)}
+.season-track{display:flex;gap:22px;width:max-content;animation:seasonal-drift 48s linear infinite}
+.season-track:hover,.season-track:focus-within{animation-play-state:paused}
+.season-track .product-card{flex:0 0 clamp(260px,28vw,365px);width:clamp(260px,28vw,365px)}
+.season-track .product-visual{height:290px;margin:0}
+.season-track .seasonal-product-image{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s ease}
+.season-track .product-card:hover .seasonal-product-image{transform:scale(1.035)}
+.season-track .seasonal-svg{object-fit:contain;padding:32px}
+@keyframes seasonal-drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.season-motion-note{margin:14px 0 0;text-align:center;color:#887568;font:italic 12px 'Playfair Display',serif}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media(max-width:850px){.season-track .product-card{flex-basis:78vw;width:78vw}.season-track .product-visual{height:260px}}
+@media(max-width:560px){.announcement-copy{font-size:8px;letter-spacing:.08em;padding:0 28px}.daily-bake-note{font-size:12px}.season-track{gap:15px}.season-track .product-card{flex-basis:82vw;width:82vw}.season-track .product-visual{height:265px}}
+@media(prefers-reduced-motion:reduce){.announcement-track,.season-track,.fruit{animation:none!important}.season-viewport{mask-image:none}.season-track{flex-wrap:wrap;width:auto;transform:none!important}.season-track [aria-hidden="true"]{display:none}.season-track .product-card{flex-basis:calc(33.333% - 15px);width:auto}}
+
+
+/* BAKER'S BEST MOTION STUDY — page-opening reveals and restrained decorative movement. */
+.bb-reveal{opacity:0;transform:translate3d(0,24px,0);filter:blur(3px);transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1),filter .85s ease;transition-delay:var(--bb-delay,0ms)}
+.bb-reveal.bb-visible{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
+.home-page .hero-copy .bb-reveal{transform:translate3d(0,30px,0)}
+.home-page .hero-art.bb-reveal{transform:translate3d(28px,0,0) scale(.97)}
+.home-page .hero-art.bb-reveal.bb-visible{transform:translate3d(0,0,0) scale(1)}
+.home-page .section-heading.bb-reveal,.home-page .intro-grid.bb-reveal{transform:translate3d(0,30px,0)}
+.sponsors-page .sponsor-stilllife .still-citrus{animation:sponsor-drift-a 8s ease-in-out infinite}
+.sponsors-page .sponsor-stilllife .still-fig{animation:sponsor-drift-b 9s ease-in-out infinite}
+.sponsors-page .sponsor-stilllife .still-flower{animation:sponsor-turn 18s ease-in-out infinite}
+.sponsors-page .sponsor-stilllife .still-leaf{animation:sponsor-drift-c 10s ease-in-out infinite}
+.sponsors-page .partner-symbol{animation:sponsor-symbol-breathe 5.5s ease-in-out infinite;transform-origin:center}
+.sponsors-page .partner-card:nth-child(even) .partner-symbol{animation-delay:-2.5s}
+.sponsors-page .note-flower{display:inline-block;animation:sponsor-turn 22s linear infinite}
+@keyframes sponsor-drift-a{0%,100%{translate:0 0;rotate:-18deg}50%{translate:0 -12px;rotate:-11deg}}
+@keyframes sponsor-drift-b{0%,100%{translate:0 0;rotate:15deg}50%{translate:0 10px;rotate:21deg}}
+@keyframes sponsor-drift-c{0%,100%{translate:0 0;rotate:25deg}50%{translate:0 -9px;rotate:17deg}}
+@keyframes sponsor-turn{0%,100%{transform:rotate(0deg) scale(1)}50%{transform:rotate(12deg) scale(1.06)}}
+@keyframes sponsor-symbol-breathe{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.09) rotate(7deg)}}
+.rewards-page .rewards-seal{animation:rewards-seal-float 8s ease-in-out infinite}
+@keyframes rewards-seal-float{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -10px;rotate:3deg}}
+.builder-page .cake-preview-panel{animation:preview-arrive 1s .2s both cubic-bezier(.2,.7,.2,1)}
+@keyframes preview-arrive{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.bb-reveal,.builder-page .cake-preview-panel{opacity:1!important;filter:none!important;transform:none!important;transition:none!important;animation:none!important}.sponsors-page .sponsor-stilllife span,.sponsors-page .partner-symbol,.sponsors-page .note-flower,.rewards-page .rewards-seal{animation:none!important}}
