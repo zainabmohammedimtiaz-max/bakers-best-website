@@ -125,7 +125,13 @@ function drawCake() {
   var spongeColour = spongeColours[selectedValue("flavour")] || "#e9c995";
   var fillingName = document.getElementById("filling").value;
   var icingName = document.getElementById("icing").value;
-  var shape = document.getElementById("cakeShape").value.toLowerCase();
+  var shapeChoice = document.getElementById("cakeShape").value;
+  var shape;
+  switch (shapeChoice) {
+    case "Heart": shape = "heart"; break;
+    case "Square": shape = "square"; break;
+    default: shape = "round";
+  }
   var style = document.getElementById("frosting").value;
   cakeTiers.innerHTML = "";
   for (var i = 0; i < count; i++) {
@@ -201,6 +207,13 @@ function showCakeReview() {
 if (cakeForm) {
   cakeForm.addEventListener("change", drawCake);
   cakeForm.addEventListener("input", drawCake);
+  cakeForm.addEventListener("reset", function (event) {
+    if (!window.confirm("Start again with a fresh cake design?")) {
+      event.preventDefault();
+    } else {
+      window.setTimeout(drawCake, 0);
+    }
+  });
   document.getElementById("reviewCake").addEventListener("click", showCakeReview);
   customColour.addEventListener("input", function () {
     cakeForm.querySelector('input[name="colour"][value="custom"]').checked = true;

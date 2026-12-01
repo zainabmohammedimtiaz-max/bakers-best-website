@@ -150,3 +150,94 @@ for (var i = 0; i < faqQuestions.length; i++) {
     if (!window.matchMedia("(min-width: 851px)").matches) closeAll();
   });
 })();
+
+// Homepage seasonal counter: duplicate the cards so the track loops without a jump.
+var seasonTrack = document.getElementById("seasonProducts");
+if (seasonTrack) {
+  var originalSeasonCards = Array.prototype.slice.call(seasonTrack.children);
+  originalSeasonCards.forEach(function (card) {
+    var duplicate = card.cloneNode(true);
+    duplicate.setAttribute("aria-hidden", "true");
+    duplicate.querySelectorAll("a, button, input, select, textarea").forEach(function (control) {
+      control.setAttribute("tabindex", "-1");
+    });
+    seasonTrack.appendChild(duplicate);
+  });
+}
+
+// A small rotating recommendation adds a useful detail to the homepage hero.
+var dailyBake = document.getElementById("dailyBake");
+if (dailyBake) {
+  var counterFavourites = ["Blood orange tart", "Fig & honey loaf", "Golden butter croissant", "Lemon & blueberry cupcake", "Pistachio & rose cookie"];
+  var dailyIndex = Math.floor(Math.random() * counterFavourites.length);
+  dailyBake.textContent = "A little recommendation from the counter: " + counterFavourites[dailyIndex] + ".";
+}
+
+// Rewards form: gentle focus and blur feedback before the full form is submitted.
+var memberFields = document.querySelectorAll("#rewardsForm input[required]:not([type=checkbox])");
+memberFields.forEach(function (field) {
+  field.addEventListener("blur", function () {
+    var invalid = field.value.trim() === "";
+    if (field.type === "email" && !invalid) invalid = field.value.indexOf("@") === -1 || field.value.indexOf(".") === -1;
+    field.setAttribute("aria-invalid", invalid ? "true" : "false");
+  });
+  field.addEventListener("input", function () {
+    if (field.getAttribute("aria-invalid") === "true" && field.value.trim() !== "") field.setAttribute("aria-invalid", "false");
+  });
+});
+
+
+// Motion study: reveal page copy and selected content as it enters the viewport.
+(function () {
+  var body = document.body;
+  var pageClass = body.classList;
+  var revealTargets = [];
+
+  if (pageClass.contains("home-page")) {
+    revealTargets = [
+      ".hero-copy > *", ".hero-art", ".intro-grid", ".season-section .section-heading",
+      ".season-motion-note", ".quote-band blockquote", ".newsletter-section > div", ".newsletter-form"
+    ];
+  } else if (pageClass.contains("sponsors-page")) {
+    revealTargets = [
+      ".sponsor-hero-copy > *", ".sponsor-stilllife", ".sponsor-intro-grid > *",
+      ".partners-section .section-heading", ".partner-card", ".partner-details", ".partner-note > *", ".become-partner > *"
+    ];
+  } else if (pageClass.contains("builder-page")) {
+    revealTargets = [".builder-heading > *", ".builder-step", ".builder-bottom > *"];
+  } else if (pageClass.contains("rewards-page")) {
+    revealTargets = [
+      ".rewards-hero-copy > *", ".how-section .section-heading > *", ".step-card",
+      ".calculator-copy > *", ".calculator-card", ".perks-section .section-heading > *",
+      ".perk", ".join-copy > *", ".join-form", ".faq-section > *"
+    ];
+  }
+
+  if (!revealTargets.length) return;
+  var elements = [];
+  revealTargets.forEach(function (selector) {
+    document.querySelectorAll(selector).forEach(function (element) {
+      if (elements.indexOf(element) === -1) elements.push(element);
+    });
+  });
+
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  elements.forEach(function (element, index) {
+    element.classList.add("bb-reveal");
+    element.style.setProperty("--bb-delay", (index < 8 ? index * 85 : (index % 4) * 65) + "ms");
+  });
+
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("bb-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+    elements.forEach(function (element) { observer.observe(element); });
+  } else {
+    elements.forEach(function (element) { element.classList.add("bb-visible"); });
+  }
+})();

@@ -9,7 +9,7 @@
   <script src="bakers-best-site.js" defer></script>
 </head>
 <body class="rewards-page">
-  <div class="announcement">A little thank-you for making us part of your day. <span>Welcome to the club.</span></div>
+  <div class="announcement" aria-label="A little thank-you for making us part of your day. Welcome to the club."><div class="announcement-track"><span class="announcement-copy">A little thank-you for making us part of your day. <span>Welcome to the club.</span></span><span class="announcement-copy" aria-hidden="true">A little thank-you for making us part of your day. <span>Welcome to the club.</span></span></div></div>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Bakers Best home"><img src="images/logo.png" alt="Bakers Best logo"></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -92,8 +92,8 @@
       <div class="join-copy"><div class="section-kicker">04 / YOUR PLACE AT OUR TABLE</div><h2>Come on in.<br><em>It's lovely here.</em></h2><p>Join Bakers Best Rewards and make every visit count. Fill in the details and we'll welcome you to the club.</p><div class="join-decoration">✳ <span>GOOD THINGS<br>ARE BETTER SHARED</span> ✳</div></div>
       <form id="rewardsForm" class="join-form" novalidate>
         <div class="form-title"><span>MEMBERSHIP FORM</span><span>01 — 04</span></div>
-        <label for="memberName">Full name</label><input type="text" id="memberName" name="memberName" placeholder="Your full name" required>
-        <label for="memberEmail">Email address</label><input type="email" id="memberEmail" name="memberEmail" placeholder="you@example.com" required>
+        <label for="memberName">Full name</label><input type="text" id="memberName" name="memberName" placeholder="Your full name" required aria-describedby="memberNameHint"><small class="field-hint" id="memberNameHint">Your name helps us personalise your welcome.</small>
+        <label for="memberEmail">Email address</label><input type="email" id="memberEmail" name="memberEmail" placeholder="you@example.com" required aria-describedby="memberEmailHint"><small class="field-hint" id="memberEmailHint">We will check the format when you leave this field.</small>
         <label for="memberPhone">Mobile number</label><input type="tel" id="memberPhone" name="memberPhone" placeholder="+971 5X XXX XXXX" required>
         <label class="consent"><input type="checkbox" id="memberConsent" required><span>I'd like to join the Bakers Best Rewards Club and agree to receive membership updates.</span></label>
         <button class="button button-dark" type="submit">Join the club <span>↗</span></button>

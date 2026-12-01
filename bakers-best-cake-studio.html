@@ -11,7 +11,7 @@
   <script src="bakers-best-cake-studio.js" defer></script>
 </head>
 <body class="builder-page">
-  <div class="announcement">A cake as individual as the occasion. <span>Made your way, with care.</span></div>
+  <div class="announcement" aria-label="A cake as individual as the occasion. Made your way, with care."><div class="announcement-track"><span class="announcement-copy">A cake as individual as the occasion. <span>Made your way, with care.</span></span><span class="announcement-copy" aria-hidden="true">A cake as individual as the occasion. <span>Made your way, with care.</span></span></div></div>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Bakers Best home"><img src="images/logo.png" alt="Bakers Best logo"></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -75,6 +75,7 @@
             <div class="range-line"><input type="range" id="cakeLayers" min="1" max="5" value="2"><strong><span id="layerValue">2</span> tiers</strong></div>
             <label class="field-label" for="cakeSize">Serving size</label>
             <select id="cakeSize" name="size"><option value="Small · 8–10 servings" data-price="140">Small · 8–10 servings</option><option value="Medium · 12–16 servings" data-price="210" selected>Medium · 12–16 servings</option><option value="Large · 20–25 servings" data-price="310">Large · 20–25 servings</option><option value="Grand · 30+ servings" data-price="440">Grand · 30+ servings</option></select>
+            <table class="serving-guide"><caption>A little guide to serving size</caption><thead><tr><th scope="col">Size</th><th scope="col">Servings</th><th scope="col">From</th></tr></thead><tbody><tr><td>Small</td><td>8–10</td><td>AED 140</td></tr><tr><td>Medium</td><td>12–16</td><td>AED 210</td></tr><tr><td>Large</td><td>20–25</td><td>AED 310</td></tr><tr><td>Grand</td><td>30+</td><td>AED 440</td></tr></tbody></table>
           </section>
 
           <section class="builder-step">
@@ -154,6 +155,7 @@
             <input type="text" id="cakeMessage" maxlength="32" placeholder="e.g. Happy Birthday, Amira">
             <label class="field-label" for="extraNotes">Any other little details?</label>
             <textarea id="extraNotes" rows="3" placeholder="Tell us about your vision, colours, theme or special requests..."></textarea>
+            <button class="builder-reset" type="reset">Reset cake choices</button>
           </section>
         </form>
       </div>
